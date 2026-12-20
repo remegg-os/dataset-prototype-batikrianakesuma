@@ -84,7 +84,7 @@ dataset-prototype-batikrianakesuma/
 
 ### 2. Data Sintetis / *Dummy* (Label `dummy_*`)
 * **`dummy_golden_qa_brk.xlsx` → `data_split/`:** 100 skenario pertanyaan uji sintetis dalam 10 kelas *intent* (termasuk 15 kueri *out-of-scope*) untuk evaluasi RAG dan klasifikasi *intent*.
-* **`dummy_customers_brk.xlsx`, `dummy_transactions_brk.xlsx`, `dummy_storefront_events_brk.xlsx`, `dummy_chat_logs_brk.xlsx`:** Data simulasi buatan tim DS-2 untuk keperluan EDA bisnis dan demonstrasi dasbor analitik Streamlit (100 pelanggan fiktif, 200 transaksi dengan 180 pesanan aktif dan 20 dibatalkan, 300 *event storefront*, dan 100 log chat).
+* **`dummy_customers_brk.xlsx`, `dummy_transactions_brk.xlsx`, `dummy_storefront_events_brk.xlsx`, `dummy_chat_logs_brk.xlsx`:** Data simulasi buatan untuk keperluan EDA bisnis dan demonstrasi dasbor analitik Streamlit (100 pelanggan fiktif, 200 transaksi dengan 180 pesanan aktif dan 20 dibatalkan, 300 *event storefront*, dan 100 log chat).
 * *Keterbatasan:* Seluruh data `dummy_*` **tidak mengandung data pribadi pelanggan asli (PII)** dan **tidak merepresentasikan transaksi atau percakapan riil** Batik Riana Kesuma. Rekomendasi stok/bisnis tidak dapat ditetapkan sebelum diuji dengan data transaksi asli.
 
 ---
@@ -102,7 +102,7 @@ Karena 50% produk (22 dari 44 SKU) berstatus *Pre-Order* tanpa harga numerik tet
 
 ---
 
-## Ringkasan Hasil Evaluasi (DS-1)
+## Ringkasan Hasil Evaluasi
 
 Evaluasi dilakukan menggunakan *test set* murni bebas kebocoran data (`data_split/rag_golden_eval_test.json`) pada *pipeline* `LOCAL_GROUNDED_PIPELINE` (`code/04_rag_evaluation.ipynb`):
 
