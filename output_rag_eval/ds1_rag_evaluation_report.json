@@ -1,0 +1,77 @@
+{
+  "project": "Batik Riana Kesuma — Digital Storefront & Product Discovery Chatbot",
+  "team": "A26-CS304",
+  "evaluated_by": "DS-1 (Rahmadi Mustafa Ghani)",
+  "generated_at": "2026-12-16 12:43:00",
+  "knowledge_base_snapshot": {
+    "katalog_items": 44,
+    "faq_entries": 32,
+    "size_chart_rows": 15
+  },
+  "intent_classification": {
+    "model_name": "TF-IDF (Word+Char) + LinearSVC",
+    "test_accuracy": 0.6875,
+    "test_macro_f1": 0.4933,
+    "target_met": false,
+    "predictions": [
+      "tanya_warna",
+      "tanya_warna",
+      "panduan_perawatan",
+      "out_of_scope",
+      "cek_ukuran",
+      "spesifikasi_produk",
+      "spesifikasi_produk",
+      "spesifikasi_produk",
+      "rekomendasi_produk",
+      "rekomendasi_produk",
+      "out_of_scope",
+      "out_of_scope",
+      "cek_ukuran",
+      "rekomendasi_produk",
+      "cek_ukuran",
+      "rekomendasi_produk"
+    ]
+  },
+  "retrieval_test_set": {
+    "dataset": "Test Set (14 In-Scope)",
+    "in_scope_queries": 14,
+    "hit_at_3": 0.7857,
+    "precision_at_3": 0.4048,
+    "mrr": 0.75,
+    "target_met": false
+  },
+  "retrieval_full_set": {
+    "dataset": "Full Set (85 In-Scope)",
+    "in_scope_queries": 85,
+    "hit_at_3": 0.8824,
+    "precision_at_3": 0.4588,
+    "mrr": 0.8196,
+    "target_met": true
+  },
+  "end_to_end_test_set": {
+    "dataset": "Test Set (16 Kueri)",
+    "execution_mode": "LOCAL_GROUNDED_PIPELINE",
+    "total_evaluated": 16,
+    "oos_total": 2,
+    "oos_handling_rate": 1.0,
+    "hallucination_count": 0,
+    "hallucination_rate": 0.0,
+    "avg_grounding_token_overlap": 0.4839,
+    "avg_latency_ms": 5.82
+  },
+  "end_to_end_full_set": {
+    "dataset": "Full Set (100 Kueri)",
+    "execution_mode": "LOCAL_GROUNDED_PIPELINE",
+    "total_evaluated": 100,
+    "oos_total": 15,
+    "oos_handling_rate": 0.9333,
+    "hallucination_count": 0,
+    "hallucination_rate": 0.0,
+    "avg_grounding_token_overlap": 0.4773,
+    "avg_latency_ms": 6.68
+  },
+  "ae_external_reports_detected": {
+    "rag_retrieval_report_found": false,
+    "e2e_chatbot_report_found": false
+  }
+}

@@ -1,0 +1,16 @@
+﻿size_id,gender,size,panjang_baju_cm,lebar_bahu_cm,lingkar_dada_cm,lingkar_pinggang_cm,lingkar_panggul_cm,lingkar_ketiak_cm,panjang_tangan_pendek_cm,panjang_tangan_7_8_cm,panjang_tangan_panjang_cm
+SZ-001,Men,S,65,43.0,108,,,,25.0,,59
+SZ-002,Men,M,70,45.0,112,,,,26.0,,60
+SZ-003,Men,L,72,47.0,116,,,,27.0,,61
+SZ-004,Men,XL,74,49.0,120,,,,28.0,,62
+SZ-005,Men,3L,76,51.0,124,,,,29.0,,63
+SZ-006,Men,4L,78,53.0,128,,,,30.0,,64
+SZ-007,Men,5L,80,55.0,130,,,,31.0,,65
+SZ-008,Women,XS,63,34.0,92,90.0,104.0,16.0,,42.0,48
+SZ-009,Women,S,65,36.0,96,92.0,106.0,18.0,,44.0,50
+SZ-010,Women,M,67,38.0,100,94.0,108.0,20.0,,46.0,52
+SZ-011,Women,L,69,40.0,104,96.0,110.0,22.0,,48.0,54
+SZ-012,Women,XL,71,42.0,108,98.0,112.0,24.0,,50.0,56
+SZ-013,Women,3L,73,44.0,112,100.0,114.0,26.0,,52.0,58
+SZ-014,Women,All Size Armhole (Kerung Lengan),70-77,44.0,120,,,,,,52
+SZ-015,Women,All Size Arm Sleeves (Tangan Langsung),70-77,,130,,,,,,52 (from the shoulder)

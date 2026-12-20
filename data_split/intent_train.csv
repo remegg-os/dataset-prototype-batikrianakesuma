@@ -1,0 +1,68 @@
+﻿qa_id,user_query,user_query_clean,expected_intent,paraphrase_group_id,is_out_of_scope,split
+TQ-002,"Apa perbedaan antara bahan Silk, Silk Crepe, dan Bamboo Silk pada koleksi dress dan selendang?","apa perbedaan antara bahan silk, silk crepe, dan bamboo silk pada koleksi dress dan selendang?",tanya_bahan,GRP-002,False,train
+TQ-003,Apakah busana siap pakai seperti Kebaya Janggan dan Outer Blazer sudah dilengkapi lapisan furing?,apakah busana siap pakai seperti kebaya janggan dan outer blazer sudah dilengkapi lapisan furing?,tanya_bahan,GRP-003,False,train
+TQ-005,Pilihan ukuran standar apa saja yang tersedia untuk busana wanita dan pria?,pilihan ukuran standar apa saja yang tersedia untuk busana wanita dan pria?,cek_ukuran,GRP-005,False,train
+TQ-006,Bagaimana panduan lingkar dada standar untuk busana wanita dan kemeja pria?,bagaimana panduan lingkar dada standar untuk busana wanita dan kemeja pria?,cek_ukuran,GRP-006,False,train
+TQ-007,Apakah pelanggan dapat memesan ukuran khusus (custom size) sesuai ukuran tubuh sendiri?,apakah pelanggan dapat memesan ukuran khusus (custom size) sesuai ukuran tubuh sendiri?,cek_ukuran,GRP-007,False,train
+TQ-008,"Berapa dimensi ukuran untuk koleksi Shawl, Stole, dan Silk Batik Scarf?","berapa dimensi ukuran untuk koleksi shawl, stole, dan silk batik scarf?",cek_ukuran,GRP-008,False,train
+TQ-010,Apakah Batik Riana Kesuma memiliki koleksi yang menggunakan pewarna alami?,apakah batik riana kesuma memiliki koleksi yang menggunakan pewarna alami?,tanya_warna,GRP-010,False,train
+TQ-012,Palet warna apa saja yang mendominasi koleksi Indonesia Fashion Week 2026?,palet warna apa saja yang mendominasi koleksi indonesia fashion week 2026?,tanya_warna,GRP-012,False,train
+TQ-015,Bagaimana cara mencuci koleksi batik berbahan katun atau viscose secara manual di rumah?,bagaimana cara mencuci koleksi batik berbahan katun atau viscose secara manual di rumah?,panduan_perawatan,GRP-015,False,train
+TQ-017,Bagaimana cara menyimpan kebaya dan batik sutra dalam jangka waktu lama di lemari?,bagaimana cara menyimpan kebaya dan batik sutra dalam jangka waktu lama di lemari?,panduan_perawatan,GRP-017,False,train
+TQ-018,Koleksi mana yang paling direkomendasikan untuk acara resepsi pernikahan atau gala dinner?,koleksi mana yang paling direkomendasikan untuk acara resepsi pernikahan atau gala dinner?,rekomendasi_acara,GRP-018,False,train
+TQ-019,Apakah tersedia rekomendasi setelan batik untuk pertemuan bisnis atau acara semi-formal kantor?,apakah tersedia rekomendasi setelan batik untuk pertemuan bisnis atau acara semi-formal kantor?,rekomendasi_acara,GRP-019,False,train
+TQ-021,Mengapa beberapa produk di katalog bertuliskan Pre-Order dan tidak mencantumkan nominal harga?,mengapa beberapa produk di katalog bertuliskan pre-order dan tidak mencantumkan nominal harga?,cek_harga,GRP-021,False,train
+TQ-022,Apakah harga yang tercantum di katalog sudah termasuk biaya pengiriman?,apakah harga yang tercantum di katalog sudah termasuk biaya pengiriman?,cek_harga,GRP-022,False,train
+TQ-024,Ekspedisi apa yang digunakan untuk pengiriman domestik dan apakah tersedia pengiriman internasional?,ekspedisi apa yang digunakan untuk pengiriman domestik dan apakah tersedia pengiriman internasional?,info_pemesanan,GRP-024,False,train
+TQ-025,Apakah Batik Riana Kesuma menerima pesanan seragam keluarga atau seragam perusahaan?,apakah batik riana kesuma menerima pesanan seragam keluarga atau seragam perusahaan?,info_pemesanan,GRP-025,False,train
+TQ-026,min syal batik yg paling murah brp ya hrgnya?,min syal batik yg paling murah brp ya hrgnya?,cek_harga,GRP-026,False,train
+TQ-027,kemeja pria lengan pndk yg pewarna alam brp hrga sm warnanya?,kemeja pria lengan pndk yg pewarna alam brp hrga sm warnanya?,spesifikasi_produk,GRP-027,False,train
+TQ-028,klo ld 108 buat baju cewek msk uk apa ya min?,klo ld 108 buat baju cewek msk uk apa ya min?,cek_ukuran,GRP-028,False,train
+TQ-030,kebaya janggan puspa yg ungu biru itu po brp lama jadinya?,kebaya janggan puspa yg ungu biru itu po brp lama jadinya?,info_pemesanan,GRP-030,False,train
+TQ-031,outer blazer yg ada obi belt merah hrgnya brp & bhn apa?,outer blazer yg ada obi belt merah hrgnya brp & bhn apa?,spesifikasi_produk,GRP-031,False,train
+TQ-032,baju setelan jeans yg blouse janggan biru msh ready? hrg brp?,baju setelan jeans yg blouse janggan biru msh ready? hrg brp?,spesifikasi_produk,GRP-032,False,train
+TQ-034,yg green hibiscus outer set hrgnya brp ya? bhn sutra bkn?,yg green hibiscus outer set hrgnya brp ya? bhn sutra bkn?,spesifikasi_produk,GRP-034,False,train
+TQ-035,navy janggan kebaya yg rok oranye/merah brp hrga & bhnnya?,navy janggan kebaya yg rok oranye/merah brp hrga & bhnnya?,spesifikasi_produk,GRP-035,False,train
+TQ-039,byrnya bs pake kartu kredit ato dp dulu klo po?,byrnya bs pake kartu kredit ato dp dulu klo po?,info_pemesanan,GRP-039,False,train
+TQ-040,admin cs on jam brp smpe jam brp? minggu buka ga?,admin cs on jam brp smpe jam brp? minggu buka ga?,info_pemesanan,GRP-040,False,train
+TQ-043,silk batik scarf yg item sm yg coklat bedanya di hrg aja ya?,silk batik scarf yg item sm yg coklat bedanya di hrg aja ya?,spesifikasi_produk,GRP-043,False,train
+TQ-045,kemeja katun cowok dipake seharian gerah ga sih bhnnya?,kemeja katun cowok dipake seharian gerah ga sih bhnnya?,tanya_bahan,GRP-045,False,train
+TQ-046,cara order lewat web gmn ya kak? trs bs kirim ke luar negri?,cara order lewat web gmn ya kak? trs bs kirim ke luar negri?,info_pemesanan,GRP-046,False,train
+TQ-047,blouse encim yg ada kerah rendanya warna apa & ready ga?,blouse encim yg ada kerah rendanya warna apa & ready ga?,spesifikasi_produk,GRP-047,False,train
+TQ-048,long outer yg all size ld nya brp cm min?,long outer yg all size ld nya brp cm min?,cek_ukuran,GRP-048,False,train
+TQ-049,"yg janggan blouse hibiscus skirt set kok ada 2 hrga (5,75jt sm 4,575jt)?","yg janggan blouse hibiscus skirt set kok ada 2 hrga (5,75jt sm 4,575jt)?",cek_harga,GRP-049,False,train
+TQ-050,baju yg ada gold foil di kategori womens apa aja?,baju yg ada gold foil di kategori womens apa aja?,rekomendasi_produk,GRP-050,False,train
+TQ-053,Dress sutra warna hitam dan cokelat yang ready stock bukan pre-order ada gak?,dress sutra warna hitam dan cokelat yang ready stock bukan pre-order ada gak?,rekomendasi_produk,GRP-053,False,train
+TQ-054,Syal atau scarf berbahan sutra warna cokelat yang harganya di bawah 800 ribu apa saja?,syal atau scarf berbahan sutra warna cokelat yang harganya di bawah 800 ribu apa saja?,rekomendasi_produk,GRP-054,False,train
+TQ-055,Busana batik wanita ukuran L (LD 104 cm) yang cocok untuk acara formal dan ready stock di bawah 4 juta?,busana batik wanita ukuran l (ld 104 cm) yang cocok untuk acara formal dan ready stock di bawah 4 juta?,rekomendasi_acara,GRP-055,False,train
+TQ-056,Kain batik lembaran katun yang belum dijahit untuk seragam keluarga dan estimasi harga satuannya berapa?,kain batik lembaran katun yang belum dijahit untuk seragam keluarga dan estimasi harga satuannya berapa?,rekomendasi_produk,GRP-056,False,train
+TQ-057,Atasan blouse wanita kasual berbahan katun warna biru untuk dipakai ke acara santai atau arisan apa saja?,atasan blouse wanita kasual berbahan katun warna biru untuk dipakai ke acara santai atau arisan apa saja?,rekomendasi_acara,GRP-057,False,train
+TQ-058,Kemeja batik pria lengan panjang berbahan katun pewarna alami untuk ukuran 3L (panjang tangan 63 cm) harganya berapa?,kemeja batik pria lengan panjang berbahan katun pewarna alami untuk ukuran 3l (panjang tangan 63 cm) harganya berapa?,spesifikasi_produk,GRP-058,False,train
+TQ-059,"Setelan kebaya atau rok batik koleksi IFW 2026 di atas 4,5 juta yang menggunakan bahan katun apa saja?","setelan kebaya atau rok batik koleksi ifw 2026 di atas 4,5 juta yang menggunakan bahan katun apa saja?",rekomendasi_produk,GRP-059,False,train
+TQ-060,Koleksi Long Outer wanita berwarna biru atau kombinasi hitam-biru di kategori Women's dan IFW 2026 apa saja?,koleksi long outer wanita berwarna biru atau kombinasi hitam-biru di kategori women's dan ifw 2026 apa saja?,rekomendasi_produk,GRP-060,False,train
+TQ-061,"Saya mau pesan One Set Classic Sogan custom size untuk acara kantor, bahannya apa, pewarnanya alami gak, dan berapa lama PO-nya?","saya mau pesan one set classic sogan custom size untuk acara kantor, bahannya apa, pewarnanya alami gak, dan berapa lama po-nya?",spesifikasi_produk,GRP-061,False,train
+TQ-062,Syal batik berbahan katun untuk hadiah di bawah 350 ribu dan berapa dimensi panjang lebarnya?,syal batik berbahan katun untuk hadiah di bawah 350 ribu dan berapa dimensi panjang lebarnya?,rekomendasi_produk,GRP-062,False,train
+TQ-063,Koleksi gaun panjang (Gown) berbahan sutra untuk acara gala dinner dan bagaimana cara perawatannya?,koleksi gaun panjang (gown) berbahan sutra untuk acara gala dinner dan bagaimana cara perawatannya?,rekomendasi_acara,GRP-063,False,train
+TQ-064,Baju wanita kategori Women's yang berbahan katun (bukan sutra) dan berstatus Pre-Order apa saja?,baju wanita kategori women's yang berbahan katun (bukan sutra) dan berstatus pre-order apa saja?,rekomendasi_produk,GRP-064,False,train
+TQ-066,"Ada gak Silk Batik Blouse warna putih-cokelat atau hitam-putih, dan apakah sudah dilengkapi furing?","ada gak silk batik blouse warna putih-cokelat atau hitam-putih, dan apakah sudah dilengkapi furing?",spesifikasi_produk,GRP-066,False,train
+TQ-068,"Saya butuh selendang berbahan sutra dengan harga di atas 1 juta rupiah, pilihan mana yang tersedia?","saya butuh selendang berbahan sutra dengan harga di atas 1 juta rupiah, pilihan mana yang tersedia?",rekomendasi_produk,GRP-068,False,train
+TQ-070,"Kalau saya pesan Kebaya Janggan Puspa (BRK-004) dengan custom size, apakah bisa ditukar jika ukurannya kurang pas?","kalau saya pesan kebaya janggan puspa (brk-004) dengan custom size, apakah bisa ditukar jika ukurannya kurang pas?",cek_ukuran,GRP-070,False,train
+TQ-071,Apakah Batik Riana Kesuma menjual kemeja batik anak laki-laki usia 5 tahun?,apakah batik riana kesuma menjual kemeja batik anak laki-laki usia 5 tahun?,out_of_scope,GRP-071,True,train
+TQ-072,Ada jual sepatu hak tinggi (heels) atau sepatu pantofel motif batik gak?,ada jual sepatu hak tinggi (heels) atau sepatu pantofel motif batik gak?,out_of_scope,GRP-072,True,train
+TQ-073,Apakah tersedia tas tangan kulit wanita atau clutch motif batik?,apakah tersedia tas tangan kulit wanita atau clutch motif batik?,out_of_scope,GRP-073,True,train
+TQ-074,Apakah Batik Riana Kesuma menyediakan layanan penyewaan kebaya dan beskap pernikahan?,apakah batik riana kesuma menyediakan layanan penyewaan kebaya dan beskap pernikahan?,out_of_scope,GRP-074,True,train
+TQ-076,Apakah tersedia layanan pembayaran COD (Bayar di Tempat) ke seluruh Indonesia?,apakah tersedia layanan pembayaran cod (bayar di tempat) ke seluruh indonesia?,out_of_scope,GRP-076,True,train
+TQ-077,Apakah workshop Batik Riana Kesuma membuka kelas kursus membatik untuk umum?,apakah workshop batik riana kesuma membuka kelas kursus membatik untuk umum?,out_of_scope,GRP-077,True,train
+TQ-079,Apakah ada kode voucher promo diskon 50% atau program pendaftaran reseller dropship?,apakah ada kode voucher promo diskon 50% atau program pendaftaran reseller dropship?,out_of_scope,GRP-079,True,train
+TQ-080,Apakah ada garansi perbaikan gratis seumur hidup jika jahitan baju lepas?,apakah ada garansi perbaikan gratis seumur hidup jika jahitan baju lepas?,out_of_scope,GRP-080,True,train
+TQ-081,Apakah Batik Riana Kesuma memproduksi mukena sutra batik atau sarung tenun ikat pria?,apakah batik riana kesuma memproduksi mukena sutra batik atau sarung tenun ikat pria?,out_of_scope,GRP-081,True,train
+TQ-083,Bagaimana prakiraan cuaca di Jakarta Selatan hari ini untuk acara garden party?,bagaimana prakiraan cuaca di jakarta selatan hari ini untuk acara garden party?,out_of_scope,GRP-083,True,train
+TQ-085,Apakah Batik Riana Kesuma menjual parfum atau pengharum ruangan aroma rempah?,apakah batik riana kesuma menjual parfum atau pengharum ruangan aroma rempah?,out_of_scope,GRP-085,True,train
+TQ-086,"Do you have any silk batik dress in stock, or are they all pre-order?","do you have any silk batik dress in stock, or are they all pre-order?",rekomendasi_produk,GRP-086,False,train
+TQ-087,What is the price and material of Handmade Hokokai Batik Fabric (BRK-023)?,what is the price and material of handmade hokokai batik fabric (brk-023)?,spesifikasi_produk,GRP-087,False,train
+TQ-088,How much is the Bamboo Silk Batik Shawl and what colors are available?,how much is the bamboo silk batik shawl and what colors are available?,spesifikasi_produk,GRP-088,False,train
+TQ-093,How should I clean a Silk Crepe Batik Shawl? Is dry clean mandatory?,how should i clean a silk crepe batik shawl? is dry clean mandatory?,panduan_perawatan,GRP-093,False,train
+TQ-095,Tell me about the Casual Janggan Blouse & Jeans Set with tumpal motifs—price and material?,tell me about the casual janggan blouse & jeans set with tumpal motifs—price and material?,spesifikasi_produk,GRP-095,False,train
+TQ-096,What is the price difference between the two Janggan Blouse & Hibiscus Batik Skirt Set items?,what is the price difference between the two janggan blouse & hibiscus batik skirt set items?,cek_harga,GRP-096,False,train
+TQ-097,Can I request a custom size for One Set Sutra Crep (BRK-042) and what measurements are needed?,can i request a custom size for one set sutra crep (brk-042) and what measurements are needed?,cek_ukuran,GRP-097,False,train
+TQ-098,What is the price of Outer Blazer & Pants Set with red obi belt (BRK-009)?,what is the price of outer blazer & pants set with red obi belt (brk-009)?,cek_harga,GRP-098,False,train

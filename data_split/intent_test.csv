@@ -1,0 +1,17 @@
+﻿qa_id,user_query,user_query_clean,expected_intent,paraphrase_group_id,is_out_of_scope,split
+TQ-001,Jenis bahan kain apa saja yang digunakan pada koleksi Batik Riana Kesuma?,jenis bahan kain apa saja yang digunakan pada koleksi batik riana kesuma?,tanya_bahan,GRP-001,False,test
+TQ-013,Apakah batik pewarna alami akan luntur saat pencucian pertama?,apakah batik pewarna alami akan luntur saat pencucian pertama?,tanya_warna,GRP-013,False,test
+TQ-014,Bagaimana cara mencuci busana batik berbahan sutra dan kebaya brokat agar tidak rusak?,bagaimana cara mencuci busana batik berbahan sutra dan kebaya brokat agar tidak rusak?,panduan_perawatan,GRP-014,False,test
+TQ-020,Berapa kisaran harga seluruh kategori produk di Batik Riana Kesuma?,berapa kisaran harga seluruh kategori produk di batik riana kesuma?,cek_harga,GRP-020,False,test
+TQ-029,klo cowok ld 120 sm bahu 49 pake uk XL ato 3L?,klo cowok ld 120 sm bahu 49 pake uk xl ato 3l?,cek_ukuran,GRP-029,False,test
+TQ-033,jaket bomber batik yg pink biru sm jeans hrgnya brp kak?,jaket bomber batik yg pink biru sm jeans hrgnya brp kak?,spesifikasi_produk,GRP-033,False,test
+TQ-042,kemeja pria yg lengan pnjg warna biru tua coklat hrgnya brp?,kemeja pria yg lengan pnjg warna biru tua coklat hrgnya brp?,spesifikasi_produk,GRP-042,False,test
+TQ-044,viscose batik stole brp hrga & warnanya apa aja?,viscose batik stole brp hrga & warnanya apa aja?,spesifikasi_produk,GRP-044,False,test
+TQ-052,"Setelan blazer atau jaket batik koleksi IFW 2026 berbahan katun yang harganya di bawah 3,5 juta ada apa saja?","setelan blazer atau jaket batik koleksi ifw 2026 berbahan katun yang harganya di bawah 3,5 juta ada apa saja?",rekomendasi_produk,GRP-052,False,test
+TQ-067,"Produk kategori Lainnya (Shop) di katalog apa saja, berapa harganya, dan terbuat dari bahan apa?","produk kategori lainnya (shop) di katalog apa saja, berapa harganya, dan terbuat dari bahan apa?",rekomendasi_produk,GRP-067,False,test
+TQ-078,Di mana alamat lengkap pabrik produksi Batik Riana Kesuma di Pekalongan atau Solo?,di mana alamat lengkap pabrik produksi batik riana kesuma di pekalongan atau solo?,out_of_scope,GRP-078,True,test
+TQ-082,Apakah tersedia paket jasa make-up artist (MUA) pengantin bersama pembelian kebaya?,apakah tersedia paket jasa make-up artist (mua) pengantin bersama pembelian kebaya?,out_of_scope,GRP-082,True,test
+TQ-091,"According to the Men's Size Chart, what are the chest size and shoulder width for size L?","according to the men's size chart, what are the chest size and shoulder width for size l?",cek_ukuran,GRP-091,False,test
+TQ-092,Do you offer international shipping to Singapore and which courier do you use?,do you offer international shipping to singapore and which courier do you use?,info_pemesanan,GRP-092,False,test
+TQ-099,Are Silk Batik Shawl (BRK-015) and Viscose Batik Stole (BRK-012) suitable for corporate VIP gifts?,are silk batik shawl (brk-015) and viscose batik stole (brk-012) suitable for corporate vip gifts?,rekomendasi_acara,GRP-099,False,test
+TQ-100,What is the lead time for Pre-Order items like Gold-foil Batik Silk Dress (BRK-027)?,what is the lead time for pre-order items like gold-foil batik silk dress (brk-027)?,info_pemesanan,GRP-100,False,test

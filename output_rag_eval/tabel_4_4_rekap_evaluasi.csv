@@ -1,0 +1,7 @@
+﻿Modul / Skenario Pengujian,Metrik Evaluasi,Nilai Skor,Target,Keterangan Hasil
+Klasifikasi Intent (10 Kelas),Accuracy (Test Set),68.8%,>= 80.0%,Model TF-IDF (Word+Char) + LinearSVC pada 16 kueri uji murni
+Klasifikasi Intent (10 Kelas),Macro-F1 Score,0.4933,>= 0.8000,Keseimbangan performa lintas 10 kelas intent
+Semantic Retrieval RAG,Hit@3 (Test / Full In-Scope),78.6% / 88.2%,>= 85.0%,Proporsi dokumen rujukan target masuk Top-3
+Semantic Retrieval RAG,MRR (Test / Full In-Scope),0.7500 / 0.8196,Mendekati 1.0,Ketepatan peringkat pertama dokumen relevan
+Penanganan Kueri Out-of-Scope,Rejection Accuracy,100.0% (93.3% Full),100.0%,Penolakan sopan pada seluruh kueri di luar katalog batik
+Answer Grounding & Hallucination,Hallucination Rate,0.0% (0 kasus),0.0%,Bebas konflik angka ukuran lama maupun harga fiktif

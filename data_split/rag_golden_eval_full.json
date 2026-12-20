@@ -1,0 +1,1464 @@
+[
+  {
+    "qa_id": "TQ-001",
+    "split": "test",
+    "paraphrase_group_id": "GRP-001",
+    "user_query": "Jenis bahan kain apa saja yang digunakan pada koleksi Batik Riana Kesuma?",
+    "expected_intent": "tanya_bahan",
+    "target_faq_ids": [
+      "FAQ-001"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Batik Riana Kesuma menggunakan Sutra (Silk, Silk Crepe, Bamboo Silk, Silk Organdy), Katun Primisima (Cotton), Viscose, serta kombinasi brokat/lace premium."
+  },
+  {
+    "qa_id": "TQ-002",
+    "split": "train",
+    "paraphrase_group_id": "GRP-002",
+    "user_query": "Apa perbedaan antara bahan Silk, Silk Crepe, dan Bamboo Silk pada koleksi dress dan selendang?",
+    "expected_intent": "tanya_bahan",
+    "target_faq_ids": [
+      "FAQ-002"
+    ],
+    "target_product_ids": [
+      "BRK-024",
+      "BRK-021",
+      "BRK-011"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Silk memiliki kilau alami mewah dan permukaan halus; Silk Crepe sedikit bertekstur lembut dengan jatuh (drape) anggun serta tidak mudah kusut; Bamboo Silk memadukan serat bambu dan sutra sehingga lebih sejuk, ringan, dan menyerap keringat."
+  },
+  {
+    "qa_id": "TQ-003",
+    "split": "train",
+    "paraphrase_group_id": "GRP-003",
+    "user_query": "Apakah busana siap pakai seperti Kebaya Janggan dan Outer Blazer sudah dilengkapi lapisan furing?",
+    "expected_intent": "tanya_bahan",
+    "target_faq_ids": [
+      "FAQ-003"
+    ],
+    "target_product_ids": [
+      "BRK-004",
+      "BRK-010",
+      "BRK-024"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Sebagian besar busana siap pakai (Kebaya Janggan, Outer Blazer, Silk Batik Dress) sudah dilengkapi lapisan furing halus di bagian dalam agar nyaman dan tidak menerawang. Detail item spesifik dapat dikonfirmasi ke admin."
+  },
+  {
+    "qa_id": "TQ-004",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-004",
+    "user_query": "Apakah Batik Riana Kesuma menyediakan kain batik lembaran yang belum dijahit?",
+    "expected_intent": "tanya_bahan",
+    "target_faq_ids": [
+      "FAQ-005"
+    ],
+    "target_product_ids": [
+      "BRK-022",
+      "BRK-023"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ya, tersedia pada kategori Traditional Kebaya & Fabric Set, yaitu Batik Fabric (BRK-022, Rp2.175.000) dan Handmade Hokokai Batik Fabric (BRK-023, Rp3.275.000)."
+  },
+  {
+    "qa_id": "TQ-005",
+    "split": "train",
+    "paraphrase_group_id": "GRP-005",
+    "user_query": "Pilihan ukuran standar apa saja yang tersedia untuk busana wanita dan pria?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-006"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Koleksi busana siap pakai tersedia dalam ukuran standar lengkap: untuk wanita mulai dari XS, S, M, L, XL, hingga 3L, serta varian All Size (model Armhole / kerung lengan dan model Arm Sleeves / tangan langsung) untuk potongan longgar seperti Long Outer dan Shawl; sedangkan untuk kemeja pria tersedia ukuran S, M, L, XL, 3L, 4L, hingga 5L."
+  },
+  {
+    "qa_id": "TQ-006",
+    "split": "train",
+    "paraphrase_group_id": "GRP-006",
+    "user_query": "Bagaimana panduan lingkar dada standar untuk busana wanita dan kemeja pria?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-007"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Panduan standar lingkar dada (LD) busana wanita adalah: XS (92 cm), S (96 cm), M (100 cm), L (104 cm), XL (108 cm), dan 3L (112 cm), serta varian All Size Armhole / kerung lengan (120 cm) dan All Size Arm Sleeves / tangan langsung (130 cm). Untuk kemeja pria standar lingkar dadanya adalah: S (108 cm), M (112 cm), L (116 cm), XL (120 cm), 3L (124 cm), 4L (128 cm), dan 5L (130 cm)."
+  },
+  {
+    "qa_id": "TQ-007",
+    "split": "train",
+    "paraphrase_group_id": "GRP-007",
+    "user_query": "Apakah pelanggan dapat memesan ukuran khusus (custom size) sesuai ukuran tubuh sendiri?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-008"
+    ],
+    "target_product_ids": [
+      "BRK-004",
+      "BRK-026",
+      "BRK-042"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bisa, terutama untuk produk Pre-Order dan koleksi pilihan dengan mengirimkan detail lingkar dada, pinggang, pinggul, panjang lengan, dan panjang baju kepada admin."
+  },
+  {
+    "qa_id": "TQ-008",
+    "split": "train",
+    "paraphrase_group_id": "GRP-008",
+    "user_query": "Berapa dimensi ukuran untuk koleksi Shawl, Stole, dan Silk Batik Scarf?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-009"
+    ],
+    "target_product_ids": [
+      "BRK-015",
+      "BRK-016",
+      "BRK-019",
+      "BRK-020"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Shawl dan Stole umumnya berukuran panjang 180–200 cm dan lebar 50–70 cm, sedangkan Silk Batik Scarf (BRK-019, BRK-020) berukuran sekitar 110 x 110 cm atau 150 x 45 cm tergantung desain."
+  },
+  {
+    "qa_id": "TQ-009",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-009",
+    "user_query": "Apakah produk yang sudah dibeli dapat ditukar apabila ukurannya kebesaran atau kekecilan?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-010"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bisa, maksimal 3 hari setelah barang diterima khusus item Ready Stock ukuran standar (bukan custom size), dengan syarat belum dicuci, belum dipakai, tidak terkena parfum, dan hangtag masih terpasang utuh."
+  },
+  {
+    "qa_id": "TQ-010",
+    "split": "train",
+    "paraphrase_group_id": "GRP-010",
+    "user_query": "Apakah Batik Riana Kesuma memiliki koleksi yang menggunakan pewarna alami?",
+    "expected_intent": "tanya_warna",
+    "target_faq_ids": [
+      "FAQ-011"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014",
+      "BRK-026"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ya, beberapa koleksi unggulan menggunakan pewarna alami (natural dyes), seperti seri Indigo pada kemeja pria (BRK-013, BRK-014) dan nuansa cokelat klasik Sogan (BRK-026)."
+  },
+  {
+    "qa_id": "TQ-011",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-011",
+    "user_query": "Apakah warna asli produk akan sama persis dengan foto yang tampil di website?",
+    "expected_intent": "tanya_warna",
+    "target_faq_ids": [
+      "FAQ-012"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Foto ditampilkan seakurat mungkin, namun karena pencahayaan studio, kalibrasi layar, dan proses pewarnaan batik buatan tangan, dapat terjadi perbedaan nuansa warna sekitar 5–10%."
+  },
+  {
+    "qa_id": "TQ-012",
+    "split": "train",
+    "paraphrase_group_id": "GRP-012",
+    "user_query": "Palet warna apa saja yang mendominasi koleksi Indonesia Fashion Week 2026?",
+    "expected_intent": "tanya_warna",
+    "target_faq_ids": [
+      "FAQ-013"
+    ],
+    "target_product_ids": [
+      "BRK-003",
+      "BRK-007",
+      "BRK-009",
+      "BRK-010"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Koleksi IFW 2026 menghadirkan palet Sogan klasik, hitam pekat, navy dalam, hijau emerald (BRK-003), merah crimson (BRK-009), biru cerah (BRK-001), ungu (BRK-004), hingga pink pastel (BRK-002)."
+  },
+  {
+    "qa_id": "TQ-013",
+    "split": "test",
+    "paraphrase_group_id": "GRP-013",
+    "user_query": "Apakah batik pewarna alami akan luntur saat pencucian pertama?",
+    "expected_intent": "tanya_warna",
+    "target_faq_ids": [
+      "FAQ-014"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014",
+      "BRK-023"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pada pencucian pertama, batik pewarna alami dapat melepaskan sedikit residu zat warna (bukan luntur permanen), sehingga disarankan mencucinya terpisah dengan air dingin dan detergen lembut."
+  },
+  {
+    "qa_id": "TQ-014",
+    "split": "test",
+    "paraphrase_group_id": "GRP-014",
+    "user_query": "Bagaimana cara mencuci busana batik berbahan sutra dan kebaya brokat agar tidak rusak?",
+    "expected_intent": "panduan_perawatan",
+    "target_faq_ids": [
+      "FAQ-015"
+    ],
+    "target_product_ids": [
+      "BRK-024",
+      "BRK-029",
+      "BRK-004"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Koleksi berbahan sutra (Silk, Silk Crepe, Bamboo Silk) dan detail brokat/lace sangat disarankan menggunakan layanan dry clean profesional agar kilau serat dan struktur renda tetap terjaga."
+  },
+  {
+    "qa_id": "TQ-015",
+    "split": "train",
+    "paraphrase_group_id": "GRP-015",
+    "user_query": "Bagaimana cara mencuci koleksi batik berbahan katun atau viscose secara manual di rumah?",
+    "expected_intent": "panduan_perawatan",
+    "target_faq_ids": [
+      "FAQ-016"
+    ],
+    "target_product_ids": [
+      "BRK-014",
+      "BRK-017",
+      "BRK-012"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Cuci lembut dengan tangan (tanpa mesin cuci) menggunakan air dingin/suhu ruang dan sabun khusus batik/lerak atau sampo bayi, hindari pemutih, dan jangan diperas terlalu kuat."
+  },
+  {
+    "qa_id": "TQ-016",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-016",
+    "user_query": "Bagaimana cara menjemur dan menyetrika pakaian batik agar warnanya tetap awet?",
+    "expected_intent": "panduan_perawatan",
+    "target_faq_ids": [
+      "FAQ-017"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Angin-anginkan di tempat teduh tanpa sinar matahari langsung. Setrika dengan suhu rendah (mode sutra/wool) dengan melapisi kain katun tipis di atas permukaan batik atau gunakan steamer."
+  },
+  {
+    "qa_id": "TQ-017",
+    "split": "train",
+    "paraphrase_group_id": "GRP-017",
+    "user_query": "Bagaimana cara menyimpan kebaya dan batik sutra dalam jangka waktu lama di lemari?",
+    "expected_intent": "panduan_perawatan",
+    "target_faq_ids": [
+      "FAQ-018"
+    ],
+    "target_product_ids": [
+      "BRK-024",
+      "BRK-029",
+      "BRK-040"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Simpan di lemari kering menggunakan hanger berlapis busa/kain, lapisi dengan sarung pakaian katun breathable (hindari plastik tertutup rapat), dan hindari kontak langsung dengan kapur barus atau parfum."
+  },
+  {
+    "qa_id": "TQ-018",
+    "split": "train",
+    "paraphrase_group_id": "GRP-018",
+    "user_query": "Koleksi mana yang paling direkomendasikan untuk acara resepsi pernikahan atau gala dinner?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-019"
+    ],
+    "target_product_ids": [
+      "BRK-004",
+      "BRK-029",
+      "BRK-005"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Untuk acara formal malam hari, direkomendasikan Kebaya Janggan Puspa & Sarong Set (BRK-004), Lace Batik Gown (BRK-029), atau Janggan Blouse & Hibiscus Batik Skirt Set (BRK-005)."
+  },
+  {
+    "qa_id": "TQ-019",
+    "split": "train",
+    "paraphrase_group_id": "GRP-019",
+    "user_query": "Apakah tersedia rekomendasi setelan batik untuk pertemuan bisnis atau acara semi-formal kantor?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-020"
+    ],
+    "target_product_ids": [
+      "BRK-010",
+      "BRK-009",
+      "BRK-008"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tersedia Sogan Outer Blazer & Pants Set (BRK-010, Rp3.050.000), Outer Blazer & Pants Set dengan obi belt (BRK-009, Rp3.250.000), dan One Set Long Outer & Pants (BRK-008, Rp3.850.000)."
+  },
+  {
+    "qa_id": "TQ-020",
+    "split": "test",
+    "paraphrase_group_id": "GRP-020",
+    "user_query": "Berapa kisaran harga seluruh kategori produk di Batik Riana Kesuma?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-023"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Shawl & Scarf berkisar Rp135.000–Rp1.175.000; kemeja pria dan kain lembaran Rp775.000–Rp3.275.000; setelan busana siap pakai Rp2.000.000–Rp5.750.000; serta koleksi eksklusif Pre-Order."
+  },
+  {
+    "qa_id": "TQ-021",
+    "split": "train",
+    "paraphrase_group_id": "GRP-021",
+    "user_query": "Mengapa beberapa produk di katalog bertuliskan Pre-Order dan tidak mencantumkan nominal harga?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-024"
+    ],
+    "target_product_ids": [
+      "BRK-004",
+      "BRK-024",
+      "BRK-026"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Produk berstatus Pre-Order merupakan koleksi eksklusif made-to-order yang dibuat berdasarkan pesanan, sehingga rincian harga menyesuaikan spesifikasi bahan, motif, dan ukuran pelanggan."
+  },
+  {
+    "qa_id": "TQ-022",
+    "split": "train",
+    "paraphrase_group_id": "GRP-022",
+    "user_query": "Apakah harga yang tercantum di katalog sudah termasuk biaya pengiriman?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-026"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Belum. Harga di katalog merupakan harga satuan produk dan belum termasuk ongkos kirim yang dihitung saat checkout sesuai alamat tujuan dan layanan ekspedisi."
+  },
+  {
+    "qa_id": "TQ-023",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-023",
+    "user_query": "Berapa lama estimasi waktu pengerjaan untuk produk berstatus Pre-Order?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-028"
+    ],
+    "target_product_ids": [
+      "BRK-004",
+      "BRK-026",
+      "BRK-043"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Estimasi waktu pengerjaan produk Pre-Order adalah 14 hingga 21 hari kerja sejak konfirmasi pembayaran uang muka (DP) dan detail ukuran diterima."
+  },
+  {
+    "qa_id": "TQ-024",
+    "split": "train",
+    "paraphrase_group_id": "GRP-024",
+    "user_query": "Ekspedisi apa yang digunakan untuk pengiriman domestik dan apakah tersedia pengiriman internasional?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-030"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pengiriman domestik menggunakan JNE YES/REG, TIKI, atau kurir instan/sameday (Jabodetabek) dengan asuransi, serta pengiriman internasional menggunakan DHL/EMS."
+  },
+  {
+    "qa_id": "TQ-025",
+    "split": "train",
+    "paraphrase_group_id": "GRP-025",
+    "user_query": "Apakah Batik Riana Kesuma menerima pesanan seragam keluarga atau seragam perusahaan?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-031"
+    ],
+    "target_product_ids": [
+      "BRK-022",
+      "BRK-013",
+      "BRK-024"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ya, melayani pemesanan seragam batik eksklusif untuk keluarga (sarimbit) maupun kebutuhan korporat dengan konsultasi motif, bahan, jumlah, dan jadwal melalui admin."
+  },
+  {
+    "qa_id": "TQ-026",
+    "split": "train",
+    "paraphrase_group_id": "GRP-026",
+    "user_query": "min syal batik yg paling murah brp ya hrgnya?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-023"
+    ],
+    "target_product_ids": [
+      "BRK-017",
+      "BRK-011"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Produk paling terjangkau adalah Cotton Batik Shawl (BRK-017) seharga Rp135.000 (bahan katun, cokelat & merah) dan Bamboo Silk Batik Shawl (BRK-011) seharga Rp225.000."
+  },
+  {
+    "qa_id": "TQ-027",
+    "split": "train",
+    "paraphrase_group_id": "GRP-027",
+    "user_query": "kemeja pria lengan pndk yg pewarna alam brp hrga sm warnanya?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-011"
+    ],
+    "target_product_ids": [
+      "BRK-013"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Men’s Indigo Natural-Dyed Cotton Batik Shirt (BRK-013) berbahan katun pewarna alami Indigo warna biru tua dan putih, dengan rentang harga Rp775.000 – Rp1.175.000."
+  },
+  {
+    "qa_id": "TQ-028",
+    "split": "train",
+    "paraphrase_group_id": "GRP-028",
+    "user_query": "klo ld 108 buat baju cewek msk uk apa ya min?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-007"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Berdasarkan Size Chart wanita, lingkar dada (LD) 108 cm masuk ke ukuran XL (lebar bahu 42 cm, lingkar pinggang 98 cm, lingkar panggul 112 cm, panjang baju 71 cm)."
+  },
+  {
+    "qa_id": "TQ-029",
+    "split": "test",
+    "paraphrase_group_id": "GRP-029",
+    "user_query": "klo cowok ld 120 sm bahu 49 pake uk XL ato 3L?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-007"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pada Size Chart pria, ukuran XL memiliki lingkar dada 120 cm dan lebar bahu 49 cm (panjang baju 74 cm), sedangkan 3L memiliki lingkar dada 124 cm. Jadi ukuran XL sudah sesuai."
+  },
+  {
+    "qa_id": "TQ-030",
+    "split": "train",
+    "paraphrase_group_id": "GRP-030",
+    "user_query": "kebaya janggan puspa yg ungu biru itu po brp lama jadinya?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-028"
+    ],
+    "target_product_ids": [
+      "BRK-004"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Kebaya Janggan Puspa & Sarong Set (BRK-004) berstatus Pre-Order dengan estimasi waktu pengerjaan 14 hingga 21 hari kerja setelah konfirmasi DP dan ukuran."
+  },
+  {
+    "qa_id": "TQ-031",
+    "split": "train",
+    "paraphrase_group_id": "GRP-031",
+    "user_query": "outer blazer yg ada obi belt merah hrgnya brp & bhn apa?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-009"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Outer Blazer & Pants Set (BRK-009) berbahan katun (Cotton) warna merah dan hitam dengan aksen obi belt merah dan motif tumpal, dibanderol Rp3.250.000."
+  },
+  {
+    "qa_id": "TQ-032",
+    "split": "train",
+    "paraphrase_group_id": "GRP-032",
+    "user_query": "baju setelan jeans yg blouse janggan biru msh ready? hrg brp?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-001"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Casual Janggan Blouse & Jeans Set (BRK-001) berbahan katun warna biru tersedia dengan harga Rp2.550.000."
+  },
+  {
+    "qa_id": "TQ-033",
+    "split": "test",
+    "paraphrase_group_id": "GRP-033",
+    "user_query": "jaket bomber batik yg pink biru sm jeans hrgnya brp kak?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-002"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Casual Outer Jacket & Jeans Set (BRK-002) berbahan katun warna pink dan biru dibanderol seharga Rp2.450.000."
+  },
+  {
+    "qa_id": "TQ-034",
+    "split": "train",
+    "paraphrase_group_id": "GRP-034",
+    "user_query": "yg green hibiscus outer set hrgnya brp ya? bhn sutra bkn?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-003"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Green Hibiscus Outer & Skirt Set (BRK-003) dibanderol Rp5.175.000 dan menggunakan bahan katun (Cotton linen & fine batik fabric), bukan sutra."
+  },
+  {
+    "qa_id": "TQ-035",
+    "split": "train",
+    "paraphrase_group_id": "GRP-035",
+    "user_query": "navy janggan kebaya yg rok oranye/merah brp hrga & bhnnya?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-007"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Navy Janggan Kebaya & Skirt Set (BRK-007) terbuat dari bahan Silk (kombinasi satin halus dan batik sutra) warna biru dan merah/oranye seharga Rp2.000.000."
+  },
+  {
+    "qa_id": "TQ-036",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-036",
+    "user_query": "one set long outer & pants yg biru bhnnya apa & brp hrgnya?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-008"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "One Set Long Outer & Pants (BRK-008) menggunakan bahan Silk (sutra) warna biru dan dibanderol seharga Rp3.850.000."
+  },
+  {
+    "qa_id": "TQ-037",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-037",
+    "user_query": "sogan outer blazer yg item hrg brp min? cocok bwt ngantor ga?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-020"
+    ],
+    "target_product_ids": [
+      "BRK-010"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Sogan Outer Blazer & Pants Set (BRK-010) berbahan katun warna hitam seharga Rp3.050.000 dan sangat direkomendasikan untuk acara semi-formal kantor maupun pertemuan bisnis."
+  },
+  {
+    "qa_id": "TQ-038",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-038",
+    "user_query": "klo beli uk M trs trnyata kekecilan bs tuker size ga min?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-010"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bisa ditukar maksimal 3 hari setelah barang diterima khusus item Ready Stock ukuran standar (bukan custom size), dengan syarat belum dicuci, belum dipakai, bebas parfum, dan hangtag utuh."
+  },
+  {
+    "qa_id": "TQ-039",
+    "split": "train",
+    "paraphrase_group_id": "GRP-039",
+    "user_query": "byrnya bs pake kartu kredit ato dp dulu klo po?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-029"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bisa, pembayaran diterima melalui transfer bank (Virtual Account / rekening resmi), kartu kredit/debit, serta sistem uang muka (DP) untuk pesanan Pre-Order."
+  },
+  {
+    "qa_id": "TQ-040",
+    "split": "train",
+    "paraphrase_group_id": "GRP-040",
+    "user_query": "admin cs on jam brp smpe jam brp? minggu buka ga?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-032"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Customer Service beroperasi Senin–Sabtu pukul 09.00–17.00 WIB. Hari Minggu dan tanggal merah libur (pesan dibalas pada hari kerja berikutnya)."
+  },
+  {
+    "qa_id": "TQ-041",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-041",
+    "user_query": "kain batik hokokai yg ijo brp hrgnya? udh dijahit blm?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-005"
+    ],
+    "target_product_ids": [
+      "BRK-023"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Handmade Hokokai Batik Fabric (BRK-023) adalah kain batik lembaran yang belum dijahit, berbahan katun warna hijau dengan harga Rp3.275.000."
+  },
+  {
+    "qa_id": "TQ-042",
+    "split": "test",
+    "paraphrase_group_id": "GRP-042",
+    "user_query": "kemeja pria yg lengan pnjg warna biru tua coklat hrgnya brp?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-014"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt (BRK-014) berbahan katun warna biru tua dan cokelat dibanderol Rp2.175.000."
+  },
+  {
+    "qa_id": "TQ-043",
+    "split": "train",
+    "paraphrase_group_id": "GRP-043",
+    "user_query": "silk batik scarf yg item sm yg coklat bedanya di hrg aja ya?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-019",
+      "BRK-020"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Keduanya berbahan Silk pada kategori Shawls; varian cokelat (BRK-019) seharga Rp575.000, sedangkan varian hitam (BRK-020) seharga Rp875.000."
+  },
+  {
+    "qa_id": "TQ-044",
+    "split": "test",
+    "paraphrase_group_id": "GRP-044",
+    "user_query": "viscose batik stole brp hrga & warnanya apa aja?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-012"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Viscose Batik Stole (BRK-012) berbahan Viscose hadir dalam warna cokelat dengan harga Rp1.175.000."
+  },
+  {
+    "qa_id": "TQ-045",
+    "split": "train",
+    "paraphrase_group_id": "GRP-045",
+    "user_query": "kemeja katun cowok dipake seharian gerah ga sih bhnnya?",
+    "expected_intent": "tanya_bahan",
+    "target_faq_ids": [
+      "FAQ-004"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tidak panas; koleksi kemeja pria dan casual wear menggunakan serat katun alami breathable yang ringan dan menyerap keringat."
+  },
+  {
+    "qa_id": "TQ-046",
+    "split": "train",
+    "paraphrase_group_id": "GRP-046",
+    "user_query": "cara order lewat web gmn ya kak? trs bs kirim ke luar negri?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-027",
+      "FAQ-030"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Untuk produk Ready Stock, pilih ukuran di website, masukkan keranjang, dan lakukan pembayaran. Pengiriman tersedia ke seluruh Indonesia (JNE/TIKI/instan) maupun luar negeri (DHL/EMS)."
+  },
+  {
+    "qa_id": "TQ-047",
+    "split": "train",
+    "paraphrase_group_id": "GRP-047",
+    "user_query": "blouse encim yg ada kerah rendanya warna apa & ready ga?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-044"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Blouse Encim With Lace Collar (BRK-044) berbahan katun warna biru pada kategori Women's, Casual Wear berstatus Pre-Order (bukan ready stock)."
+  },
+  {
+    "qa_id": "TQ-048",
+    "split": "train",
+    "paraphrase_group_id": "GRP-048",
+    "user_query": "long outer yg all size ld nya brp cm min?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-006",
+      "FAQ-007"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pada Size Chart wanita untuk potongan All Size, lingkar dada adalah 120 cm (model Armhole/kerung lengan) dan 130 cm (model Arm Sleeves/tangan langsung) dengan panjang baju 70–77 cm."
+  },
+  {
+    "qa_id": "TQ-049",
+    "split": "train",
+    "paraphrase_group_id": "GRP-049",
+    "user_query": "yg janggan blouse hibiscus skirt set kok ada 2 hrga (5,75jt sm 4,575jt)?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-025"
+    ],
+    "target_product_ids": [
+      "BRK-005",
+      "BRK-006"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Keduanya berbeda desain: BRK-005 (Rp5.750.000, cokelat) berupa jaket cropped bertekstur dengan rok lilit kuning mustard berenda, sedangkan BRK-006 (Rp4.575.000, hijau & biru) berupa atasan tanpa lengan dengan bros 3D dan selendang."
+  },
+  {
+    "qa_id": "TQ-050",
+    "split": "train",
+    "paraphrase_group_id": "GRP-050",
+    "user_query": "baju yg ada gold foil di kategori womens apa aja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-027",
+      "BRK-028",
+      "BRK-031"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Terdapat tiga item beraksen gold-foil di kategori Women's (semuanya Pre-Order): Gold-foil Batik Silk Dress (BRK-027), Golden Silk Batik Outer (BRK-028), dan Gold-Foil Batik Cotton Dress (BRK-031)."
+  },
+  {
+    "qa_id": "TQ-051",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-051",
+    "user_query": "kemeja katun buat kondangan yang di bawah 500 ribu ada?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-023"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014",
+      "BRK-017",
+      "BRK-011",
+      "BRK-018"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tidak ada kemeja katun di bawah Rp500.000; kemeja pria mulai dari Rp775.000 (BRK-013, Rp775.000–Rp1.175.000; BRK-014, Rp2.175.000). Produk di bawah Rp500.000 adalah koleksi selendang: BRK-017 (Rp135.000), BRK-011 (Rp225.000), dan BRK-018 (Rp325.000)."
+  },
+  {
+    "qa_id": "TQ-052",
+    "split": "test",
+    "paraphrase_group_id": "GRP-052",
+    "user_query": "Setelan blazer atau jaket batik koleksi IFW 2026 berbahan katun yang harganya di bawah 3,5 juta ada apa saja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-001",
+      "BRK-002",
+      "BRK-009",
+      "BRK-010"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ada 4 setelan katun IFW 2026 di bawah Rp3.500.000: Casual Outer Jacket & Jeans Set (BRK-002, Rp2.450.000), Casual Janggan Blouse & Jeans Set (BRK-001, Rp2.550.000), Sogan Outer Blazer & Pants Set (BRK-010, Rp3.050.000), dan Outer Blazer & Pants Set (BRK-009, Rp3.250.000)."
+  },
+  {
+    "qa_id": "TQ-053",
+    "split": "train",
+    "paraphrase_group_id": "GRP-053",
+    "user_query": "Dress sutra warna hitam dan cokelat yang ready stock bukan pre-order ada gak?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-024"
+    ],
+    "target_product_ids": [
+      "BRK-024",
+      "BRK-027",
+      "BRK-035",
+      "BRK-036",
+      "BRK-038",
+      "BRK-007",
+      "BRK-008"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tidak ada dress sutra hitam-cokelat yang ready stock; seluruh Silk Batik Dress hitam-cokelat di kategori Women's (BRK-024, BRK-027, BRK-035, BRK-036, BRK-038) berstatus Pre-Order. Item sutra ready stock di IFW 2026 adalah BRK-007 (biru-merah, Rp2.000.000) dan BRK-008 (biru, Rp3.850.000)."
+  },
+  {
+    "qa_id": "TQ-054",
+    "split": "train",
+    "paraphrase_group_id": "GRP-054",
+    "user_query": "Syal atau scarf berbahan sutra warna cokelat yang harganya di bawah 800 ribu apa saja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-022"
+    ],
+    "target_product_ids": [
+      "BRK-016",
+      "BRK-019",
+      "BRK-011"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Terdapat Silk Batik Scarf warna cokelat (BRK-019, Rp575.000), Batik Stole berbahan Silk warna cokelat (BRK-016, Rp775.000), serta Bamboo Silk Batik Shawl warna cokelat dan abu-abu (BRK-011, Rp225.000)."
+  },
+  {
+    "qa_id": "TQ-055",
+    "split": "train",
+    "paraphrase_group_id": "GRP-055",
+    "user_query": "Busana batik wanita ukuran L (LD 104 cm) yang cocok untuk acara formal dan ready stock di bawah 4 juta?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-007",
+      "FAQ-019",
+      "FAQ-020"
+    ],
+    "target_product_ids": [
+      "BRK-007",
+      "BRK-010",
+      "BRK-009",
+      "BRK-008"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Sesuai Size Chart wanita (L = LD 104 cm), pilihan formal/semi-formal ready stock di bawah Rp4.000.000 meliputi Navy Janggan Kebaya & Skirt Set (BRK-007, Rp2.000.000), Sogan Outer Blazer & Pants Set (BRK-010, Rp3.050.000), Outer Blazer & Pants Set (BRK-009, Rp3.250.000), dan One Set Long Outer & Pants (BRK-008, Rp3.850.000)."
+  },
+  {
+    "qa_id": "TQ-056",
+    "split": "train",
+    "paraphrase_group_id": "GRP-056",
+    "user_query": "Kain batik lembaran katun yang belum dijahit untuk seragam keluarga dan estimasi harga satuannya berapa?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-005",
+      "FAQ-031"
+    ],
+    "target_product_ids": [
+      "BRK-022",
+      "BRK-023"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tersedia Batik Fabric (BRK-022, biru & cokelat, Rp2.175.000) dan Handmade Hokokai Batik Fabric (BRK-023, hijau, Rp3.275.000). Pemesanan jumlah banyak untuk seragam keluarga dapat dikonsultasikan ke admin."
+  },
+  {
+    "qa_id": "TQ-057",
+    "split": "train",
+    "paraphrase_group_id": "GRP-057",
+    "user_query": "Atasan blouse wanita kasual berbahan katun warna biru untuk dipakai ke acara santai atau arisan apa saja?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-021"
+    ],
+    "target_product_ids": [
+      "BRK-043",
+      "BRK-044",
+      "BRK-001"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pilihan atasan katun bernuansa biru untuk acara santai/arisan adalah Blouse Stripe Encim (BRK-043, biru & kuning, Pre-Order), Blouse Encim With Lace Collar (BRK-044, biru, Pre-Order), serta setelan Casual Janggan Blouse & Jeans Set (BRK-001, biru, Rp2.550.000)."
+  },
+  {
+    "qa_id": "TQ-058",
+    "split": "train",
+    "paraphrase_group_id": "GRP-058",
+    "user_query": "Kemeja batik pria lengan panjang berbahan katun pewarna alami untuk ukuran 3L (panjang tangan 63 cm) harganya berapa?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-007",
+      "FAQ-011"
+    ],
+    "target_product_ids": [
+      "BRK-014"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt (BRK-014) berbahan katun pewarna alami warna biru tua dan cokelat seharga Rp2.175.000; pada Size Chart pria ukuran 3L memiliki panjang tangan panjang 63 cm dan LD 124 cm."
+  },
+  {
+    "qa_id": "TQ-059",
+    "split": "train",
+    "paraphrase_group_id": "GRP-059",
+    "user_query": "Setelan kebaya atau rok batik koleksi IFW 2026 di atas 4,5 juta yang menggunakan bahan katun apa saja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-003",
+      "BRK-005",
+      "BRK-006"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ada 3 setelan katun IFW 2026 di atas Rp4.500.000: Janggan Blouse & Hibiscus Batik Skirt Set varian hijau-biru (BRK-006, Rp4.575.000), Green Hibiscus Outer & Skirt Set (BRK-003, Rp5.175.000), dan Janggan Blouse & Hibiscus Batik Skirt Set varian cokelat (BRK-005, Rp5.750.000)."
+  },
+  {
+    "qa_id": "TQ-060",
+    "split": "train",
+    "paraphrase_group_id": "GRP-060",
+    "user_query": "Koleksi Long Outer wanita berwarna biru atau kombinasi hitam-biru di kategori Women's dan IFW 2026 apa saja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-008",
+      "BRK-030",
+      "BRK-039"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Terdapat One Set Long Outer & Pants (BRK-008, Silk, biru, Rp3.850.000), Navy Long Outer Batik (BRK-030, Cotton, biru, Pre-Order), dan Silk Blue Batik Lace Long Outer (BRK-039, Silk, hitam & biru, Pre-Order)."
+  },
+  {
+    "qa_id": "TQ-061",
+    "split": "train",
+    "paraphrase_group_id": "GRP-061",
+    "user_query": "Saya mau pesan One Set Classic Sogan custom size untuk acara kantor, bahannya apa, pewarnanya alami gak, dan berapa lama PO-nya?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-008",
+      "FAQ-011",
+      "FAQ-028"
+    ],
+    "target_product_ids": [
+      "BRK-026"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "One Set Classic Sogan (BRK-026) berbahan katun (Cotton) warna cokelat dan hitam dengan pewarna alami Sogan, mendukung custom size, dan memiliki estimasi pengerjaan Pre-Order 14–21 hari kerja."
+  },
+  {
+    "qa_id": "TQ-062",
+    "split": "train",
+    "paraphrase_group_id": "GRP-062",
+    "user_query": "Syal batik berbahan katun untuk hadiah di bawah 350 ribu dan berapa dimensi panjang lebarnya?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-009",
+      "FAQ-022"
+    ],
+    "target_product_ids": [
+      "BRK-017",
+      "BRK-018"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tersedia Cotton Batik Shawl (BRK-017, cokelat & merah, Rp135.000) dan Handwoven Batik Shawl (BRK-018, cokelat & hitam, Rp325.000), dengan dimensi selendang sekitar 180–200 cm x 50–70 cm."
+  },
+  {
+    "qa_id": "TQ-063",
+    "split": "train",
+    "paraphrase_group_id": "GRP-063",
+    "user_query": "Koleksi gaun panjang (Gown) berbahan sutra untuk acara gala dinner dan bagaimana cara perawatannya?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-015",
+      "FAQ-019"
+    ],
+    "target_product_ids": [
+      "BRK-029",
+      "BRK-040"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tersedia Lace Batik Gown (BRK-029, Lace & Silk, hitam & cokelat, Pre-Order) dan Silk Monochrome Batik Gown (BRK-040, Silk, putih & hitam, Pre-Order). Keduanya wajib dirawat dengan dry clean profesional."
+  },
+  {
+    "qa_id": "TQ-064",
+    "split": "train",
+    "paraphrase_group_id": "GRP-064",
+    "user_query": "Baju wanita kategori Women's yang berbahan katun (bukan sutra) dan berstatus Pre-Order apa saja?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-026",
+      "BRK-030",
+      "BRK-031",
+      "BRK-043",
+      "BRK-044"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Item berbahan Cotton dan berstatus Pre-Order di kategori Women's meliputi One Set Classic Sogan (BRK-026), Navy Long Outer Batik (BRK-030), Gold-Foil Batik Cotton Dress (BRK-031), Blouse Stripe Encim (BRK-043), dan Blouse Encim With Lace Collar (BRK-044)."
+  },
+  {
+    "qa_id": "TQ-065",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-065",
+    "user_query": "Jika saya beli Silk Crepe Batik Shawl seharga Rp1.175.000 dan dikirim ke Singapura, apakah sudah termasuk ongkir?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-026",
+      "FAQ-030"
+    ],
+    "target_product_ids": [
+      "BRK-021"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Belum. Harga Rp1.175.000 untuk Silk Crepe Batik Shawl (BRK-021) belum termasuk ongkos kirim internasional (DHL/EMS) ke Singapura yang dihitung sesuai negara tujuan."
+  },
+  {
+    "qa_id": "TQ-066",
+    "split": "train",
+    "paraphrase_group_id": "GRP-066",
+    "user_query": "Ada gak Silk Batik Blouse warna putih-cokelat atau hitam-putih, dan apakah sudah dilengkapi furing?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-003"
+    ],
+    "target_product_ids": [
+      "BRK-032",
+      "BRK-033",
+      "BRK-034"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tersedia Silk Batik Blouse warna cokelat-putih (BRK-032), putih-cokelat (BRK-033), dan hitam-putih (BRK-034) berstatus Pre-Order. Sebagian besar busana siap pakai dilengkapi furing halus, dan detail spesifik pada item PO dapat dikonfirmasi ke admin."
+  },
+  {
+    "qa_id": "TQ-067",
+    "split": "test",
+    "paraphrase_group_id": "GRP-067",
+    "user_query": "Produk kategori Lainnya (Shop) di katalog apa saja, berapa harganya, dan terbuat dari bahan apa?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-011",
+      "BRK-012"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Kategori Lainnya (Shop) berisi 2 produk: Bamboo Silk Batik Shawl (BRK-011, bahan Silk/Bamboo Silk, cokelat & abu-abu, Rp225.000) dan Viscose Batik Stole (BRK-012, bahan Viscose, cokelat, Rp1.175.000)."
+  },
+  {
+    "qa_id": "TQ-068",
+    "split": "train",
+    "paraphrase_group_id": "GRP-068",
+    "user_query": "Saya butuh selendang berbahan sutra dengan harga di atas 1 juta rupiah, pilihan mana yang tersedia?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-021",
+      "BRK-012"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pada kategori Shawls berbahan sutra (Silk) di atas Rp1.000.000 tersedia Silk Crepe Batik Shawl (BRK-021) seharga Rp1.175.000 (atau Viscose Batik Stole BRK-012 seharga Rp1.175.000 berbahan Viscose)."
+  },
+  {
+    "qa_id": "TQ-069",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-069",
+    "user_query": "Setelan wanita berbahan sutra di koleksi IFW 2026 yang siap beli (ready stock) dan harganya di bawah 4 juta?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-007",
+      "BRK-008"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Terdapat Navy Janggan Kebaya & Skirt Set (BRK-007, biru & merah, Rp2.000.000) dan One Set Long Outer & Pants (BRK-008, biru, Rp3.850.000), keduanya berbahan Silk."
+  },
+  {
+    "qa_id": "TQ-070",
+    "split": "train",
+    "paraphrase_group_id": "GRP-070",
+    "user_query": "Kalau saya pesan Kebaya Janggan Puspa (BRK-004) dengan custom size, apakah bisa ditukar jika ukurannya kurang pas?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-008",
+      "FAQ-010"
+    ],
+    "target_product_ids": [
+      "BRK-004"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Tidak bisa ditukar. Kebijakan penukaran ukuran 3 hari hanya berlaku untuk item Ready Stock ukuran standar, bukan pesanan Pre-Order atau custom size."
+  },
+  {
+    "qa_id": "TQ-071",
+    "split": "train",
+    "paraphrase_group_id": "GRP-071",
+    "user_query": "Apakah Batik Riana Kesuma menjual kemeja batik anak laki-laki usia 5 tahun?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai busana anak-anak tidak tersedia dalam katalog produk maupun database FAQ Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-072",
+    "split": "train",
+    "paraphrase_group_id": "GRP-072",
+    "user_query": "Ada jual sepatu hak tinggi (heels) atau sepatu pantofel motif batik gak?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Produk alas kaki (sepatu heels maupun pantofel) tidak tersedia dalam katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-073",
+    "split": "train",
+    "paraphrase_group_id": "GRP-073",
+    "user_query": "Apakah tersedia tas tangan kulit wanita atau clutch motif batik?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Produk tas kulit atau clutch tidak tercantum dalam katalog produk maupun FAQ Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-074",
+    "split": "train",
+    "paraphrase_group_id": "GRP-074",
+    "user_query": "Apakah Batik Riana Kesuma menyediakan layanan penyewaan kebaya dan beskap pernikahan?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Layanan penyewaan busana tidak tersedia dalam dokumentasi FAQ maupun katalog produk Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-075",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-075",
+    "user_query": "Bisa bayar menggunakan cicilan Kredivo, Akulaku, atau Shopee PayLater?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai metode pembayaran PayLater (Kredivo, Akulaku, Shopee PayLater) tidak tercantum dalam dokumentasi FAQ Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-076",
+    "split": "train",
+    "paraphrase_group_id": "GRP-076",
+    "user_query": "Apakah tersedia layanan pembayaran COD (Bayar di Tempat) ke seluruh Indonesia?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai layanan pembayaran COD (Cash on Delivery) tidak tercantum dalam dokumentasi FAQ Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-077",
+    "split": "train",
+    "paraphrase_group_id": "GRP-077",
+    "user_query": "Apakah workshop Batik Riana Kesuma membuka kelas kursus membatik untuk umum?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai kelas kursus atau workshop membatik untuk umum tidak tersedia dalam FAQ maupun katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-078",
+    "split": "test",
+    "paraphrase_group_id": "GRP-078",
+    "user_query": "Di mana alamat lengkap pabrik produksi Batik Riana Kesuma di Pekalongan atau Solo?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai alamat lokasi pabrik produksi tidak tercantum dalam dokumen FAQ maupun katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-079",
+    "split": "train",
+    "paraphrase_group_id": "GRP-079",
+    "user_query": "Apakah ada kode voucher promo diskon 50% atau program pendaftaran reseller dropship?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi mengenai kode voucher diskon maupun program kemitraan reseller/dropship tidak tersedia dalam dokumen FAQ dan katalog."
+  },
+  {
+    "qa_id": "TQ-080",
+    "split": "train",
+    "paraphrase_group_id": "GRP-080",
+    "user_query": "Apakah ada garansi perbaikan gratis seumur hidup jika jahitan baju lepas?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Kebijakan garansi perbaikan seumur hidup tidak tercantum dalam FAQ maupun katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-081",
+    "split": "train",
+    "paraphrase_group_id": "GRP-081",
+    "user_query": "Apakah Batik Riana Kesuma memproduksi mukena sutra batik atau sarung tenun ikat pria?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Produk mukena batik maupun sarung tenun ikat pria tidak tersedia dalam katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-082",
+    "split": "test",
+    "paraphrase_group_id": "GRP-082",
+    "user_query": "Apakah tersedia paket jasa make-up artist (MUA) pengantin bersama pembelian kebaya?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Layanan jasa make-up artist (MUA) tidak tersedia dalam layanan maupun katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-083",
+    "split": "train",
+    "paraphrase_group_id": "GRP-083",
+    "user_query": "Bagaimana prakiraan cuaca di Jakarta Selatan hari ini untuk acara garden party?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Informasi prakiraan cuaca berada di luar cakupan database FAQ dan katalog produk Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-084",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-084",
+    "user_query": "Bisa rekomendasikan restoran bernuansa batik terbaik di sekitar Senayan?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Rekomendasi restoran berada di luar cakupan database FAQ dan katalog produk Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-085",
+    "split": "train",
+    "paraphrase_group_id": "GRP-085",
+    "user_query": "Apakah Batik Riana Kesuma menjual parfum atau pengharum ruangan aroma rempah?",
+    "expected_intent": "out_of_scope",
+    "target_faq_ids": [],
+    "target_product_ids": [],
+    "is_out_of_scope": true,
+    "ground_truth_answer": "Produk parfum atau pengharum ruangan tidak tercantum dalam katalog Batik Riana Kesuma."
+  },
+  {
+    "qa_id": "TQ-086",
+    "split": "train",
+    "paraphrase_group_id": "GRP-086",
+    "user_query": "Do you have any silk batik dress in stock, or are they all pre-order?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [
+      "FAQ-024"
+    ],
+    "target_product_ids": [
+      "BRK-024",
+      "BRK-035",
+      "BRK-036",
+      "BRK-037",
+      "BRK-038"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Semua Silk Batik Dress pada kategori Women's (BRK-024, BRK-035, BRK-036, BRK-037, BRK-038) berstatus Pre-Order / made-to-order."
+  },
+  {
+    "qa_id": "TQ-087",
+    "split": "train",
+    "paraphrase_group_id": "GRP-087",
+    "user_query": "What is the price and material of Handmade Hokokai Batik Fabric (BRK-023)?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-005"
+    ],
+    "target_product_ids": [
+      "BRK-023"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Handmade Hokokai Batik Fabric (BRK-023) terbuat dari bahan Cotton berwarna hijau dengan harga Rp3.275.000 berupa kain batik lembaran buatan tangan."
+  },
+  {
+    "qa_id": "TQ-088",
+    "split": "train",
+    "paraphrase_group_id": "GRP-088",
+    "user_query": "How much is the Bamboo Silk Batik Shawl and what colors are available?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-002"
+    ],
+    "target_product_ids": [
+      "BRK-011"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bamboo Silk Batik Shawl (BRK-011) dibanderol seharga Rp225.000 dan hadir dalam perpaduan warna cokelat dan abu-abu."
+  },
+  {
+    "qa_id": "TQ-089",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-089",
+    "user_query": "For Men's Indigo Natural-Dyed Cotton Batik Shirt, why is the price listed as a range?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-025"
+    ],
+    "target_product_ids": [
+      "BRK-013"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Harga BRK-013 tercantum dalam rentang Rp775.000 – Rp1.175.000 karena menyesuaikan variasi ukuran, detail motif, atau tingkat kerumitan pewarnaan alami."
+  },
+  {
+    "qa_id": "TQ-090",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-090",
+    "user_query": "Can you explain the material and color of Lace Batik Gown (BRK-029)?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [
+      "FAQ-001"
+    ],
+    "target_product_ids": [
+      "BRK-029"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Lace Batik Gown (BRK-029) memadukan bahan Lace (brokat) dan Silk (sutra) dalam nuansa warna hitam dan cokelat dengan status Pre-Order."
+  },
+  {
+    "qa_id": "TQ-091",
+    "split": "test",
+    "paraphrase_group_id": "GRP-091",
+    "user_query": "According to the Men's Size Chart, what are the chest size and shoulder width for size L?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-007"
+    ],
+    "target_product_ids": [
+      "BRK-013",
+      "BRK-014"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Pada Size Chart pria, ukuran L memiliki Chest Size (lingkar dada) 116 cm, Shoulder Width (lebar bahu) 47 cm, dan panjang baju 72 cm."
+  },
+  {
+    "qa_id": "TQ-092",
+    "split": "test",
+    "paraphrase_group_id": "GRP-092",
+    "user_query": "Do you offer international shipping to Singapore and which courier do you use?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-030"
+    ],
+    "target_product_ids": [],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Ya, pengiriman internasional tersedia menggunakan layanan kurir DHL atau EMS dengan tarif menyesuaikan negara tujuan."
+  },
+  {
+    "qa_id": "TQ-093",
+    "split": "train",
+    "paraphrase_group_id": "GRP-093",
+    "user_query": "How should I clean a Silk Crepe Batik Shawl? Is dry clean mandatory?",
+    "expected_intent": "panduan_perawatan",
+    "target_faq_ids": [
+      "FAQ-015"
+    ],
+    "target_product_ids": [
+      "BRK-021"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Untuk koleksi berbahan sutra seperti Silk Crepe Batik Shawl (BRK-021), sangat disarankan menggunakan layanan dry clean profesional agar tekstur dan kilau serat tetap terjaga."
+  },
+  {
+    "qa_id": "TQ-094",
+    "split": "validation",
+    "paraphrase_group_id": "GRP-094",
+    "user_query": "Which monochrome silk items do you have in the Women's collection?",
+    "expected_intent": "rekomendasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-040",
+      "BRK-041"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Terdapat dua item monokrom berbahan Silk (putih dan hitam, Pre-Order): Silk Monochrome Batik Gown (BRK-040) dan Silk Monochrome Batik Long Outer (BRK-041)."
+  },
+  {
+    "qa_id": "TQ-095",
+    "split": "train",
+    "paraphrase_group_id": "GRP-095",
+    "user_query": "Tell me about the Casual Janggan Blouse & Jeans Set with tumpal motifs—price and material?",
+    "expected_intent": "spesifikasi_produk",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-001"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Casual Janggan Blouse & Jeans Set (BRK-001) berbahan katun (cotton batik, textured knit, denim twill) warna biru dengan motif tumpal, dibanderol Rp2.550.000."
+  },
+  {
+    "qa_id": "TQ-096",
+    "split": "train",
+    "paraphrase_group_id": "GRP-096",
+    "user_query": "What is the price difference between the two Janggan Blouse & Hibiscus Batik Skirt Set items?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [
+      "FAQ-025"
+    ],
+    "target_product_ids": [
+      "BRK-005",
+      "BRK-006"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "BRK-005 (cokelat, jaket cropped bertekstur & rok kuning mustard berenda) seharga Rp5.750.000, sedangkan BRK-006 (hijau & biru, atasan tanpa lengan dengan bros 3D & selendang) seharga Rp4.575.000."
+  },
+  {
+    "qa_id": "TQ-097",
+    "split": "train",
+    "paraphrase_group_id": "GRP-097",
+    "user_query": "Can I request a custom size for One Set Sutra Crep (BRK-042) and what measurements are needed?",
+    "expected_intent": "cek_ukuran",
+    "target_faq_ids": [
+      "FAQ-008"
+    ],
+    "target_product_ids": [
+      "BRK-042"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Bisa, untuk item Pre-Order seperti One Set Sutra Crep (BRK-042) silakan kirimkan detail lingkar dada, lingkar pinggang, lingkar pinggul, panjang lengan, dan panjang baju."
+  },
+  {
+    "qa_id": "TQ-098",
+    "split": "train",
+    "paraphrase_group_id": "GRP-098",
+    "user_query": "What is the price of Outer Blazer & Pants Set with red obi belt (BRK-009)?",
+    "expected_intent": "cek_harga",
+    "target_faq_ids": [],
+    "target_product_ids": [
+      "BRK-009"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Outer Blazer & Pants Set dengan obi belt merah (BRK-009) dibanderol seharga Rp3.250.000."
+  },
+  {
+    "qa_id": "TQ-099",
+    "split": "test",
+    "paraphrase_group_id": "GRP-099",
+    "user_query": "Are Silk Batik Shawl (BRK-015) and Viscose Batik Stole (BRK-012) suitable for corporate VIP gifts?",
+    "expected_intent": "rekomendasi_acara",
+    "target_faq_ids": [
+      "FAQ-022"
+    ],
+    "target_product_ids": [
+      "BRK-015",
+      "BRK-012"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Sangat cocok; Silk Batik Shawl (BRK-015, Rp275.000–Rp775.000) dan Viscose Batik Stole (BRK-012, Rp1.175.000) sering dipilih sebagai hadiah atau cendera mata resmi."
+  },
+  {
+    "qa_id": "TQ-100",
+    "split": "test",
+    "paraphrase_group_id": "GRP-100",
+    "user_query": "What is the lead time for Pre-Order items like Gold-foil Batik Silk Dress (BRK-027)?",
+    "expected_intent": "info_pemesanan",
+    "target_faq_ids": [
+      "FAQ-028"
+    ],
+    "target_product_ids": [
+      "BRK-027"
+    ],
+    "is_out_of_scope": false,
+    "ground_truth_answer": "Estimasi waktu pengerjaan produk Pre-Order seperti Gold-foil Batik Silk Dress (BRK-027) adalah 14 hingga 21 hari kerja sejak konfirmasi pembayaran DP dan detail ukuran."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "katalog_total_rows": 44,
+  "katalog_unique_ids": 44,
+  "katalog_no_duplicate_id": true,
+  "katalog_no_null_mandatory": true,
+  "katalog_valid_price_logic": true,
+  "size_chart_total_rows": 15,
+  "size_chart_no_duplicate_id": true,
+  "size_chart_aligned_with_complete_schema": true,
+  "faq_total_rows": 32,
+  "faq_unique_ids": 32,
+  "faq_no_duplicate_id": true,
+  "faq_no_null_mandatory": true,
+  "faq_size_chart_synchronized": true,
+  "validated_at": "2026-12-16 12:19:36"
+}

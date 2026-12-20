@@ -1,0 +1,18 @@
+﻿qa_id,user_query,user_query_clean,expected_intent,paraphrase_group_id,is_out_of_scope,split
+TQ-004,Apakah Batik Riana Kesuma menyediakan kain batik lembaran yang belum dijahit?,apakah batik riana kesuma menyediakan kain batik lembaran yang belum dijahit?,tanya_bahan,GRP-004,False,validation
+TQ-009,Apakah produk yang sudah dibeli dapat ditukar apabila ukurannya kebesaran atau kekecilan?,apakah produk yang sudah dibeli dapat ditukar apabila ukurannya kebesaran atau kekecilan?,cek_ukuran,GRP-009,False,validation
+TQ-011,Apakah warna asli produk akan sama persis dengan foto yang tampil di website?,apakah warna asli produk akan sama persis dengan foto yang tampil di website?,tanya_warna,GRP-011,False,validation
+TQ-016,Bagaimana cara menjemur dan menyetrika pakaian batik agar warnanya tetap awet?,bagaimana cara menjemur dan menyetrika pakaian batik agar warnanya tetap awet?,panduan_perawatan,GRP-016,False,validation
+TQ-023,Berapa lama estimasi waktu pengerjaan untuk produk berstatus Pre-Order?,berapa lama estimasi waktu pengerjaan untuk produk berstatus pre-order?,info_pemesanan,GRP-023,False,validation
+TQ-036,one set long outer & pants yg biru bhnnya apa & brp hrgnya?,one set long outer & pants yg biru bhnnya apa & brp hrgnya?,spesifikasi_produk,GRP-036,False,validation
+TQ-037,sogan outer blazer yg item hrg brp min? cocok bwt ngantor ga?,sogan outer blazer yg item hrg brp min? cocok bwt ngantor ga?,rekomendasi_acara,GRP-037,False,validation
+TQ-038,klo beli uk M trs trnyata kekecilan bs tuker size ga min?,klo beli uk m trs trnyata kekecilan bs tuker size ga min?,cek_ukuran,GRP-038,False,validation
+TQ-041,kain batik hokokai yg ijo brp hrgnya? udh dijahit blm?,kain batik hokokai yg ijo brp hrgnya? udh dijahit blm?,spesifikasi_produk,GRP-041,False,validation
+TQ-051,kemeja katun buat kondangan yang di bawah 500 ribu ada?,kemeja katun buat kondangan yang di bawah 500 ribu ada?,rekomendasi_produk,GRP-051,False,validation
+TQ-065,"Jika saya beli Silk Crepe Batik Shawl seharga Rp1.175.000 dan dikirim ke Singapura, apakah sudah termasuk ongkir?","jika saya beli silk crepe batik shawl seharga rp1.175.000 dan dikirim ke singapura, apakah sudah termasuk ongkir?",cek_harga,GRP-065,False,validation
+TQ-069,Setelan wanita berbahan sutra di koleksi IFW 2026 yang siap beli (ready stock) dan harganya di bawah 4 juta?,setelan wanita berbahan sutra di koleksi ifw 2026 yang siap beli (ready stock) dan harganya di bawah 4 juta?,rekomendasi_produk,GRP-069,False,validation
+TQ-075,"Bisa bayar menggunakan cicilan Kredivo, Akulaku, atau Shopee PayLater?","bisa bayar menggunakan cicilan kredivo, akulaku, atau shopee paylater?",out_of_scope,GRP-075,True,validation
+TQ-084,Bisa rekomendasikan restoran bernuansa batik terbaik di sekitar Senayan?,bisa rekomendasikan restoran bernuansa batik terbaik di sekitar senayan?,out_of_scope,GRP-084,True,validation
+TQ-089,"For Men's Indigo Natural-Dyed Cotton Batik Shirt, why is the price listed as a range?","for men's indigo natural-dyed cotton batik shirt, why is the price listed as a range?",cek_harga,GRP-089,False,validation
+TQ-090,Can you explain the material and color of Lace Batik Gown (BRK-029)?,can you explain the material and color of lace batik gown (brk-029)?,spesifikasi_produk,GRP-090,False,validation
+TQ-094,Which monochrome silk items do you have in the Women's collection?,which monochrome silk items do you have in the women's collection?,rekomendasi_produk,GRP-094,False,validation

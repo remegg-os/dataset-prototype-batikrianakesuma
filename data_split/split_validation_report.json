@@ -1,0 +1,18 @@
+{
+  "total_samples": 100,
+  "total_paraphrase_groups": 100,
+  "train_count": 67,
+  "validation_count": 17,
+  "test_count": 16,
+  "overlap_paraphrase_groups": 0,
+  "overlap_exact_queries": 0,
+  "anti_data_leakage_status": "PASS",
+  "intent_classes_count": 10,
+  "out_of_scope_in_test": 2,
+  "synced_size_chart_qa_ids": [
+    "TQ-005",
+    "TQ-006",
+    "TQ-048"
+  ],
+  "generated_at": "2026-12-13 16:41:03"
+}

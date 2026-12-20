@@ -1,0 +1,177 @@
+﻿source_product_id,source_nama_produk,source_kategori,rank,rec_product_id,rec_nama_produk,rec_kategori,rec_harga,similarity_score,match_reason
+BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,1,BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,Rp2.450.000,0.5968,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,2,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.4701,Kategori Sama • Bahan Cotton
+BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,3,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.4523,Kategori Sama • Bahan Cotton
+BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,4,BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,Rp2.000.000,0.4385,Kategori Sama • Segmen Harga Setara
+BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,1,BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,Rp2.550.000,0.5968,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,2,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.4284,Kategori Sama • Bahan Cotton
+BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,3,BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,Rp5.175.000,0.4264,Kategori Sama • Bahan Cotton
+BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,4,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.4246,Kategori Sama • Bahan Cotton
+BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,1,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.6119,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,2,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.6066,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,3,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.5342,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,4,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.5191,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-004,Kebaya Janggan Puspa & Sarong Set,Indonesia Fashion Week 2026,1,BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,Rp2.000.000,0.4619,Kategori Sama • Bahan Silk
+BRK-004,Kebaya Janggan Puspa & Sarong Set,Indonesia Fashion Week 2026,2,BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,Rp3.850.000,0.4224,Kategori Sama • Bahan Silk
+BRK-004,Kebaya Janggan Puspa & Sarong Set,Indonesia Fashion Week 2026,3,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.3578,Kategori Sama
+BRK-004,Kebaya Janggan Puspa & Sarong Set,Indonesia Fashion Week 2026,4,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.3548,Kategori Sama
+BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,1,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.8155,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,2,BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,Rp5.175.000,0.6119,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,3,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.5822,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,4,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.5682,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,1,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.8155,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,2,BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,Rp5.175.000,0.6066,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,3,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.5666,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,4,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.5589,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,1,BRK-004,Kebaya Janggan Puspa & Sarong Set,Indonesia Fashion Week 2026,Pre-Order,0.4619,Kategori Sama • Bahan Silk
+BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,2,BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,Rp3.850.000,0.443,Kategori Sama • Bahan Silk
+BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,3,BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,Rp2.550.000,0.4385,Kategori Sama • Segmen Harga Setara
+BRK-007,Navy Janggan Kebaya & Skirt Set,Indonesia Fashion Week 2026,4,BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,Rp2.450.000,0.418,Kategori Sama • Segmen Harga Setara
+BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,1,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.5483,Kategori Sama • Segmen Harga Setara
+BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,2,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.5182,Kategori Sama • Segmen Harga Setara
+BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,3,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.4634,Kategori Sama • Segmen Harga Setara
+BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,4,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.4606,Kategori Sama • Segmen Harga Setara
+BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,1,BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.050.000,0.7019,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,2,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.5682,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,3,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.5589,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,4,BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,Rp5.175.000,0.5191,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,1,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.7019,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,2,BRK-005,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp5.750.000,0.5822,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,3,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.5666,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-010,Sogan Outer Blazer & Pants Set,Indonesia Fashion Week 2026,4,BRK-008,One Set Long Outer & Pants,Indonesia Fashion Week 2026,Rp3.850.000,0.5483,Kategori Sama • Segmen Harga Setara
+BRK-011,Bamboo Silk Batik Shawl,Lainnya (Shop),1,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.4202,Bahan Silk • Segmen Harga Setara
+BRK-011,Bamboo Silk Batik Shawl,Lainnya (Shop),2,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.3644,Bahan Silk • Segmen Harga Setara
+BRK-011,Bamboo Silk Batik Shawl,Lainnya (Shop),3,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.3591,Bahan Silk • Segmen Harga Setara
+BRK-011,Bamboo Silk Batik Shawl,Lainnya (Shop),4,BRK-012,Viscose Batik Stole,Lainnya (Shop),Rp1.175.000,0.3164,Kategori Sama
+BRK-012,Viscose Batik Stole,Lainnya (Shop),1,BRK-011,Bamboo Silk Batik Shawl,Lainnya (Shop),Rp225.000,0.3164,Kategori Sama
+BRK-012,Viscose Batik Stole,Lainnya (Shop),2,BRK-016,Batik Stole,Shawls,Rp775.000,0.2222,Gaya & Motif Serupa
+BRK-012,Viscose Batik Stole,Lainnya (Shop),3,BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,Rp2.175.000,0.2029,Segmen Harga Setara
+BRK-012,Viscose Batik Stole,Lainnya (Shop),4,BRK-021,Silk Crepe Batik Shawl,Shawls,Rp1.175.000,0.1975,Segmen Harga Setara
+BRK-013,Men’s Indigo Natural-Dyed Cotton Batik Shirt,Men's,1,BRK-014,Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt,Men's,Rp2.175.000,0.7253,Kategori Sama • Bahan Cotton
+BRK-013,Men’s Indigo Natural-Dyed Cotton Batik Shirt,Men's,2,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.3079,Bahan Cotton • Segmen Harga Setara
+BRK-013,Men’s Indigo Natural-Dyed Cotton Batik Shirt,Men's,3,BRK-018,Handwoven Batik Shawl,Shawls,Rp325.000,0.2363,Bahan Cotton • Segmen Harga Setara
+BRK-013,Men’s Indigo Natural-Dyed Cotton Batik Shirt,Men's,4,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.1558,Segmen Harga Setara
+BRK-014,Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt,Men's,1,BRK-013,Men’s Indigo Natural-Dyed Cotton Batik Shirt,Men's,Rp775.000 - Rp1.175.000,0.7253,Kategori Sama • Bahan Cotton
+BRK-014,Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt,Men's,2,BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,Rp2.175.000,0.2395,Bahan Cotton • Segmen Harga Setara
+BRK-014,Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt,Men's,3,BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,Rp2.550.000,0.2305,Bahan Cotton • Segmen Harga Setara
+BRK-014,Men’s Natural-Dyed Long-Sleeve Cotton Batik Shirt,Men's,4,BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,Rp2.450.000,0.2252,Bahan Cotton • Segmen Harga Setara
+BRK-015,Silk Batik Shawl,Shawls,1,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.7166,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-015,Silk Batik Shawl,Shawls,2,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.7163,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-015,Silk Batik Shawl,Shawls,3,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.665,Kategori Sama • Segmen Harga Setara
+BRK-015,Silk Batik Shawl,Shawls,4,BRK-021,Silk Crepe Batik Shawl,Shawls,Rp1.175.000,0.6429,Kategori Sama • Bahan Silk
+BRK-016,Batik Stole,Shawls,1,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.486,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-016,Batik Stole,Shawls,2,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.4794,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-016,Batik Stole,Shawls,3,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.4728,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-016,Batik Stole,Shawls,4,BRK-021,Silk Crepe Batik Shawl,Shawls,Rp1.175.000,0.3852,Kategori Sama • Bahan Silk
+BRK-017,Cotton Batik Shawl,Shawls,1,BRK-018,Handwoven Batik Shawl,Shawls,Rp325.000,0.6866,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-017,Cotton Batik Shawl,Shawls,2,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.665,Kategori Sama • Segmen Harga Setara
+BRK-017,Cotton Batik Shawl,Shawls,3,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.5366,Kategori Sama • Segmen Harga Setara
+BRK-017,Cotton Batik Shawl,Shawls,4,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.5349,Kategori Sama • Segmen Harga Setara
+BRK-018,Handwoven Batik Shawl,Shawls,1,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.6866,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-018,Handwoven Batik Shawl,Shawls,2,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.5673,Kategori Sama • Segmen Harga Setara
+BRK-018,Handwoven Batik Shawl,Shawls,3,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.4666,Kategori Sama • Segmen Harga Setara
+BRK-018,Handwoven Batik Shawl,Shawls,4,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.466,Kategori Sama • Segmen Harga Setara
+BRK-019,Silk Batik Scarf,Shawls,1,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.9825,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-019,Silk Batik Scarf,Shawls,2,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.7163,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-019,Silk Batik Scarf,Shawls,3,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.5366,Kategori Sama • Segmen Harga Setara
+BRK-019,Silk Batik Scarf,Shawls,4,BRK-021,Silk Crepe Batik Shawl,Shawls,Rp1.175.000,0.5205,Kategori Sama • Bahan Silk
+BRK-020,Silk Batik Scarf,Shawls,1,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.9825,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-020,Silk Batik Scarf,Shawls,2,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.7166,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-020,Silk Batik Scarf,Shawls,3,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.5349,Kategori Sama • Segmen Harga Setara
+BRK-020,Silk Batik Scarf,Shawls,4,BRK-021,Silk Crepe Batik Shawl,Shawls,Rp1.175.000,0.5146,Kategori Sama • Bahan Silk
+BRK-021,Silk Crepe Batik Shawl,Shawls,1,BRK-015,Silk Batik Shawl,Shawls,Rp275.000 - Rp775.000,0.6429,Kategori Sama • Bahan Silk
+BRK-021,Silk Crepe Batik Shawl,Shawls,2,BRK-019,Silk Batik Scarf,Shawls,Rp575.000,0.5205,Kategori Sama • Bahan Silk
+BRK-021,Silk Crepe Batik Shawl,Shawls,3,BRK-020,Silk Batik Scarf,Shawls,Rp875.000,0.5146,Kategori Sama • Bahan Silk
+BRK-021,Silk Crepe Batik Shawl,Shawls,4,BRK-017,Cotton Batik Shawl,Shawls,Rp135.000,0.5072,Kategori Sama
+BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,1,BRK-023,Handmade Hokokai Batik Fabric,Traditional Kebaya & Fabric Set,Rp3.275.000,0.5463,Kategori Sama • Bahan Cotton
+BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,2,BRK-001,Casual Janggan Blouse & Jeans Set,Indonesia Fashion Week 2026,Rp2.550.000,0.3316,Bahan Cotton • Segmen Harga Setara
+BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,3,BRK-002,Casual Outer Jacket & Jeans Set,Indonesia Fashion Week 2026,Rp2.450.000,0.3252,Bahan Cotton • Segmen Harga Setara
+BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,4,BRK-026,One Set Classic Sogan,Women's,Pre-Order,0.2747,Bahan Cotton
+BRK-023,Handmade Hokokai Batik Fabric,Traditional Kebaya & Fabric Set,1,BRK-022,Batik Fabric,Traditional Kebaya & Fabric Set,Rp2.175.000,0.5463,Kategori Sama • Bahan Cotton
+BRK-023,Handmade Hokokai Batik Fabric,Traditional Kebaya & Fabric Set,2,BRK-003,Green Hibiscus Outer & Skirt Set,Indonesia Fashion Week 2026,Rp5.175.000,0.3548,Bahan Cotton • Segmen Harga Setara
+BRK-023,Handmade Hokokai Batik Fabric,Traditional Kebaya & Fabric Set,3,BRK-006,Janggan Blouse & Hibiscus Batik Skirt Set,Indonesia Fashion Week 2026,Rp4.575.000,0.3303,Bahan Cotton • Segmen Harga Setara
+BRK-023,Handmade Hokokai Batik Fabric,Traditional Kebaya & Fabric Set,4,BRK-009,Outer Blazer & Pants Set,Indonesia Fashion Week 2026,Rp3.250.000,0.3264,Bahan Cotton • Segmen Harga Setara
+BRK-024,Silk Batik Dress,Women's,1,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.6841,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-024,Silk Batik Dress,Women's,2,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.5733,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-024,Silk Batik Dress,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.5592,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-024,Silk Batik Dress,Women's,4,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.5489,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-025,Batik Silk Dress Set with Outer,Women's,1,BRK-027,Gold-foil Batik Silk Dress,Women's,Pre-Order,0.5389,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-025,Batik Silk Dress Set with Outer,Women's,2,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.5232,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-025,Batik Silk Dress Set with Outer,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.5109,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-025,Batik Silk Dress Set with Outer,Women's,4,BRK-041,Silk Monochrome Batik Long Outer,Women's,Pre-Order,0.501,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-026,One Set Classic Sogan,Women's,1,BRK-043,Blouse Stripe Encim,Women's,Pre-Order,0.5073,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-026,One Set Classic Sogan,Women's,2,BRK-031,Gold-Foil Batik Cotton Dress,Women's,Pre-Order,0.4804,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-026,One Set Classic Sogan,Women's,3,BRK-044,Blouse Encim With Lace Collar,Women's,Pre-Order,0.4706,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-026,One Set Classic Sogan,Women's,4,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.4298,Kategori Sama • Segmen Harga Setara
+BRK-027,Gold-foil Batik Silk Dress,Women's,1,BRK-025,Batik Silk Dress Set with Outer,Women's,Pre-Order,0.5389,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-027,Gold-foil Batik Silk Dress,Women's,2,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.537,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-027,Gold-foil Batik Silk Dress,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.523,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-027,Gold-foil Batik Silk Dress,Women's,4,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.5185,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-028,Golden Silk Batik Outer,Women's,1,BRK-039,Silk Blue Batik Lace Long Outer,Women's,Pre-Order,0.516,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-028,Golden Silk Batik Outer,Women's,2,BRK-041,Silk Monochrome Batik Long Outer,Women's,Pre-Order,0.5143,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-028,Golden Silk Batik Outer,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.514,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-028,Golden Silk Batik Outer,Women's,4,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.5134,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-029,Lace Batik Gown,Women's,1,BRK-040,Silk Monochrome Batik Gown,Women's,Pre-Order,0.443,Kategori Sama • Segmen Harga Setara
+BRK-029,Lace Batik Gown,Women's,2,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.4076,Kategori Sama • Segmen Harga Setara
+BRK-029,Lace Batik Gown,Women's,3,BRK-025,Batik Silk Dress Set with Outer,Women's,Pre-Order,0.4032,Kategori Sama • Segmen Harga Setara
+BRK-029,Lace Batik Gown,Women's,4,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.402,Kategori Sama • Segmen Harga Setara
+BRK-030,Navy Long Outer Batik,Women's,1,BRK-039,Silk Blue Batik Lace Long Outer,Women's,Pre-Order,0.4877,Kategori Sama • Segmen Harga Setara
+BRK-030,Navy Long Outer Batik,Women's,2,BRK-041,Silk Monochrome Batik Long Outer,Women's,Pre-Order,0.4561,Kategori Sama • Segmen Harga Setara
+BRK-030,Navy Long Outer Batik,Women's,3,BRK-031,Gold-Foil Batik Cotton Dress,Women's,Pre-Order,0.454,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-030,Navy Long Outer Batik,Women's,4,BRK-044,Blouse Encim With Lace Collar,Women's,Pre-Order,0.4337,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-031,Gold-Foil Batik Cotton Dress,Women's,1,BRK-026,One Set Classic Sogan,Women's,Pre-Order,0.4804,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-031,Gold-Foil Batik Cotton Dress,Women's,2,BRK-027,Gold-foil Batik Silk Dress,Women's,Pre-Order,0.4606,Kategori Sama • Segmen Harga Setara
+BRK-031,Gold-Foil Batik Cotton Dress,Women's,3,BRK-030,Navy Long Outer Batik,Women's,Pre-Order,0.454,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-031,Gold-Foil Batik Cotton Dress,Women's,4,BRK-043,Blouse Stripe Encim,Women's,Pre-Order,0.4539,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-032,Silk Batik Blouse,Women's,1,BRK-034,Silk Batik Blouse,Women's,Pre-Order,0.6285,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-032,Silk Batik Blouse,Women's,2,BRK-033,Silk Batik Blouse,Women's,Pre-Order,0.5979,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-032,Silk Batik Blouse,Women's,3,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.5109,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-032,Silk Batik Blouse,Women's,4,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.5076,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-033,Silk Batik Blouse,Women's,1,BRK-034,Silk Batik Blouse,Women's,Pre-Order,0.6116,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-033,Silk Batik Blouse,Women's,2,BRK-032,Silk Batik Blouse,Women's,Pre-Order,0.5979,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-033,Silk Batik Blouse,Women's,3,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.5197,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-033,Silk Batik Blouse,Women's,4,BRK-028,Golden Silk Batik Outer,Women's,Pre-Order,0.5043,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-034,Silk Batik Blouse,Women's,1,BRK-032,Silk Batik Blouse,Women's,Pre-Order,0.6285,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-034,Silk Batik Blouse,Women's,2,BRK-033,Silk Batik Blouse,Women's,Pre-Order,0.6116,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-034,Silk Batik Blouse,Women's,3,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.5379,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-034,Silk Batik Blouse,Women's,4,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.5256,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-035,Silk Batik Dress,Women's,1,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.591,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-035,Silk Batik Dress,Women's,2,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.5635,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-035,Silk Batik Dress,Women's,3,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.5602,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-035,Silk Batik Dress,Women's,4,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.5592,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-036,Silk Batik Dress,Women's,1,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.5636,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-036,Silk Batik Dress,Women's,2,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.5635,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-036,Silk Batik Dress,Women's,3,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.5489,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-036,Silk Batik Dress,Women's,4,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.5289,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-037,Silk Batik Dress,Women's,1,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.6007,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-037,Silk Batik Dress,Women's,2,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.5733,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-037,Silk Batik Dress,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.5602,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-037,Silk Batik Dress,Women's,4,BRK-027,Gold-foil Batik Silk Dress,Women's,Pre-Order,0.537,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-038,Silk Batik Dress,Women's,1,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.6841,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-038,Silk Batik Dress,Women's,2,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.6007,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-038,Silk Batik Dress,Women's,3,BRK-035,Silk Batik Dress,Women's,Pre-Order,0.591,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-038,Silk Batik Dress,Women's,4,BRK-036,Silk Batik Dress,Women's,Pre-Order,0.5636,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-039,Silk Blue Batik Lace Long Outer,Women's,1,BRK-041,Silk Monochrome Batik Long Outer,Women's,Pre-Order,0.6448,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-039,Silk Blue Batik Lace Long Outer,Women's,2,BRK-028,Golden Silk Batik Outer,Women's,Pre-Order,0.516,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-039,Silk Blue Batik Lace Long Outer,Women's,3,BRK-025,Batik Silk Dress Set with Outer,Women's,Pre-Order,0.4929,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-039,Silk Blue Batik Lace Long Outer,Women's,4,BRK-030,Navy Long Outer Batik,Women's,Pre-Order,0.4877,Kategori Sama • Segmen Harga Setara
+BRK-040,Silk Monochrome Batik Gown,Women's,1,BRK-041,Silk Monochrome Batik Long Outer,Women's,Pre-Order,0.5981,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-040,Silk Monochrome Batik Gown,Women's,2,BRK-037,Silk Batik Dress,Women's,Pre-Order,0.4958,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-040,Silk Monochrome Batik Gown,Women's,3,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.4918,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-040,Silk Monochrome Batik Gown,Women's,4,BRK-028,Golden Silk Batik Outer,Women's,Pre-Order,0.4855,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-041,Silk Monochrome Batik Long Outer,Women's,1,BRK-039,Silk Blue Batik Lace Long Outer,Women's,Pre-Order,0.6448,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-041,Silk Monochrome Batik Long Outer,Women's,2,BRK-040,Silk Monochrome Batik Gown,Women's,Pre-Order,0.5981,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-041,Silk Monochrome Batik Long Outer,Women's,3,BRK-028,Golden Silk Batik Outer,Women's,Pre-Order,0.5143,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-041,Silk Monochrome Batik Long Outer,Women's,4,BRK-025,Batik Silk Dress Set with Outer,Women's,Pre-Order,0.501,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-042,One Set Sutra Crep,Women's,1,BRK-025,Batik Silk Dress Set with Outer,Women's,Pre-Order,0.4923,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-042,One Set Sutra Crep,Women's,2,BRK-024,Silk Batik Dress,Women's,Pre-Order,0.4761,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-042,One Set Sutra Crep,Women's,3,BRK-038,Silk Batik Dress,Women's,Pre-Order,0.4643,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-042,One Set Sutra Crep,Women's,4,BRK-028,Golden Silk Batik Outer,Women's,Pre-Order,0.4641,Kategori Sama • Bahan Silk • Segmen Harga Setara
+BRK-043,Blouse Stripe Encim,Women's,1,BRK-044,Blouse Encim With Lace Collar,Women's,Pre-Order,0.6005,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-043,Blouse Stripe Encim,Women's,2,BRK-026,One Set Classic Sogan,Women's,Pre-Order,0.5073,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-043,Blouse Stripe Encim,Women's,3,BRK-031,Gold-Foil Batik Cotton Dress,Women's,Pre-Order,0.4539,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-043,Blouse Stripe Encim,Women's,4,BRK-030,Navy Long Outer Batik,Women's,Pre-Order,0.4308,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-044,Blouse Encim With Lace Collar,Women's,1,BRK-043,Blouse Stripe Encim,Women's,Pre-Order,0.6005,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-044,Blouse Encim With Lace Collar,Women's,2,BRK-026,One Set Classic Sogan,Women's,Pre-Order,0.4706,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-044,Blouse Encim With Lace Collar,Women's,3,BRK-031,Gold-Foil Batik Cotton Dress,Women's,Pre-Order,0.4458,Kategori Sama • Bahan Cotton • Segmen Harga Setara
+BRK-044,Blouse Encim With Lace Collar,Women's,4,BRK-030,Navy Long Outer Batik,Women's,Pre-Order,0.4337,Kategori Sama • Bahan Cotton • Segmen Harga Setara
